@@ -1,0 +1,804 @@
+country,reg_no,name,nace_primary,nace_primary_desc,nace_secondary,nace_secondary_desc,legal_form,legal_form_desc,address,postcode,city,municipality,country_code,website,email,phone,employees,share_capital,registration_date,foundation_date,dissolution_date,last_annual_accounts,status,status_detail,vat_registered,in_bankruptcy,under_liquidation,activity_description,source_url
+SE,161029988209,,47.91,,49.42;81.23,,91,Offentlig korporation och anstalt,NICKELSBO 202,31452,UNNARYD,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/161029988209
+SE,165020983036,,47.91,,,,96,,6 SQUARE THIERS 75016 PARIS,00000,UTLANDET,,SE,,,,,,20250228,,,,active,,,,,,https://www.allabolag.se/165020983036
+SE,165021005235,,47.91,,,,96,,"HANS BROGES GADE 2, ST 8000 AARHUS C",00000,UTLANDET,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165021005235
+SE,165021007173,,47.91,,,,96,,SOLPLASSVEGEN 16 2319 HAMAR,00000,UTLANDET,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/165021007173
+SE,165021007736,,47.91,,,,96,,101 IMPASSE DES CIGALES 2 13340 ROGNAC,00000,UTLANDET,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165021007736
+SE,165021008668,,47.91,,,,96,,"9 VALLEY ROAD, MARKFIELD LEICESTER, LE67 9QS",00000,UTLANDET,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165021008668
+SE,165021008957,,47.91,,,,96,,CALLE SEQUIA CALVERA 34 A SEDAVI 46910 VALENCIA,00000,UTLANDET,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165021008957
+SE,165021010086,,47.91,,,,96,,"8 Office Block, Nora LEVER COURT, RANDOLPH STREET LONDON, NW1 0TS",00000,UTLANDET,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165021010086
+SE,165021010235,,47.91,,,,96,,29 RUE DES MESNIERS 16710 SAINT-YRIEIX-SUR-CHARENTE,00000,UTLANDET,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165021010235
+SE,165021011571,,47.91,,,,96,,4 RUE DE KOUROU 31240 L UNION,00000,UTLANDET,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/165021011571
+SE,165021011647,,47.91,,,,96,,"KNOCKNAMADDEREE, BALLINACURRA MIDLETON, CORK, P25V578",00000,UTLANDET,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/165021011647
+SE,165021012421,,47.91,,,,96,,RUE DE L´AUTONOMIE 14 1070 BRUXELLES,00000,UTLANDET,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/165021012421
+SE,165021012801,,47.91,,,,96,,MARIELUNDVEJ 17K 2730 HERLEV,00000,UTLANDET,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/165021012801
+SE,165021013551,,47.91,,,,96,,"A-614, 58-1 GYEONGGI-DO 679 GUGAL-DONG YONGIN-SI 16976",00000,UTLANDET,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/165021013551
+SE,165021013973,,47.91,,,,96,,"ED OASIS BUSINESS CENTRE S/N OFICINA 9 29602 MARBELLA, MALAGA",00000,UTLANDET,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165021013973
+SE,165021014054,,47.91,,,,96,,TRONDHEIMSVEIEN 100 0565 OSLO,00000,UTLANDET,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165021014054
+SE,165021014070,,47.91,,,,96,,WROCLAWSKA 41 55-095 MIRKOW,00000,UTLANDET,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165021014070
+SE,165021014419,,62.20,,47.91,,96,,"DVINU IELA 1, KADAGA ADAZU PAG., ADAZU NOV. LV-2103",00000,UTLANDET,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165021014419
+SE,165021015531,,47.91,,,,96,,"ALEEA SLT.ION ELEFTERESCU, NR.15 CAMERA 3, SCARA C ETAJ 3 AP. 26 MUNICIPIUL BOTOSANI JUD. BOTOSANI",00000,UTLANDET,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/165021015531
+SE,165560021569,,64.92,,47.91,,49,Övrigt enskilt företag,MÖLLEGRÄNDEN 19,25223,HELSINGBORG,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560021569
+SE,165560303017,,47.91,,,,49,Övrigt enskilt företag,PALERMOGATAN 19,11556,STOCKHOLM,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560303017
+SE,165560326505,,47.91,,,,49,Övrigt enskilt företag,STUREGATAN 24  BV,11436,STOCKHOLM,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560326505
+SE,165560659608,,47.91,,,,49,Övrigt enskilt företag,SKOLGATAN 6,75311,UPPSALA,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560659608
+SE,165560726662,,47.91,,,,49,Övrigt enskilt företag,BOX 11011,50711,BORÅS,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560726662
+SE,165560789785,,47.91,,81.21;47.79;43.35;88.10,,49,Övrigt enskilt företag,STRANDVÄGEN 3  1TR,83532,KROKOM,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165560789785
+SE,165561567529,,47.91,,,,49,Övrigt enskilt företag,VIRKESVÄGEN 26,12030,STOCKHOLM,,SE,,,,,,19720101,,,,active,,,,,,https://www.allabolag.se/165561567529
+SE,165561746297,,43.32,,69.20;47.12;79.90;47.91,,49,Övrigt enskilt företag,SULVÄGEN 50,12640,HÄGERSTEN,,SE,,,,,,19730101,,,,active,,,,,,https://www.allabolag.se/165561746297
+SE,165562278480,,47.79,,47.91,,49,Övrigt enskilt företag,SÖDRA PROMENADEN 35,60234,NORRKÖPING,,SE,,,,,,19830514,,,,active,,,,,,https://www.allabolag.se/165562278480
+SE,165562599505,,47.91,,,,49,Övrigt enskilt företag,KÅRLINGS HAGE 1,64731,MARIEFRED,,SE,,,,,,19850625,,,,active,,,,,,https://www.allabolag.se/165562599505
+SE,165562639483,,47.91,,,,49,Övrigt enskilt företag,NYGATAN 3,65220,KARLSTAD,,SE,,,,,,19880115,,,,active,,,,,,https://www.allabolag.se/165562639483
+SE,165562653815,,47.91,,47.79,,49,Övrigt enskilt företag,BOX 1321,70113,ÖREBRO,,SE,,,,,,19851210,,,,active,,,,,,https://www.allabolag.se/165562653815
+SE,165562692474,,68.31,,47.91,,49,Övrigt enskilt företag,STORA LUGGAVI GÅRD,71692,FJUGESTA,,SE,,,,,,19860122,,,,active,,,,,,https://www.allabolag.se/165562692474
+SE,165562728732,,47.91,,,,49,Övrigt enskilt företag,SUNNERSTAVÄGEN 26 J,75651,UPPSALA,,SE,,,,,,19860319,,,,active,,,,,,https://www.allabolag.se/165562728732
+SE,165562877018,,47.91,,,,49,Övrigt enskilt företag,UPPLAGSVÄGEN 26 D,97253,LULEÅ,,SE,,,,,,19861217,,,,active,,,,,,https://www.allabolag.se/165562877018
+SE,165562986769,,47.91,,,,49,Övrigt enskilt företag,ENKÖPINGSVÄGEN 14  HUS 2,17069,SOLNA,,SE,,,,,,19870625,,,,active,,,,,,https://www.allabolag.se/165562986769
+SE,165563338283,,33.12,,46.86;33.20;47.91,,49,Övrigt enskilt företag,TUNABERGSVÄGEN 6,14743,TUMBA,,SE,,,,,,19880909,,,,active,,,,,,https://www.allabolag.se/165563338283
+SE,165563559433,,47.91,,,,49,Övrigt enskilt företag,BJÄLVERUD 481,68693,SUNNE,,SE,,,,,,19890423,,,,active,,,,,,https://www.allabolag.se/165563559433
+SE,165563593606,,47.91,,,,49,Övrigt enskilt företag,SVENSKSUNDSVÄGEN 13,11149,STOCKHOLM,,SE,,,,,,19890507,,,,active,,,,,,https://www.allabolag.se/165563593606
+SE,165563683506,,93.29,,47.91,,49,Övrigt enskilt företag,LUNDAGATAN 36 C LGH 1102,11727,STOCKHOLM,,SE,,,,,,19890903,,,,active,,,,,,https://www.allabolag.se/165563683506
+SE,165563790533,,47.91,,47.79,,49,Övrigt enskilt företag,SKJULSTAGATAN 17,63229,ESKILSTUNA,,SE,,,,,,19891210,,,,active,,,,,,https://www.allabolag.se/165563790533
+SE,165563947661,,01.47,,47.91;64.99,,49,Övrigt enskilt företag,HOLM SJÖÖ 2,74962,ÖRSUNDSBRO,,SE,,,,,,19900514,,,,active,,,,,,https://www.allabolag.se/165563947661
+SE,165564036480,,47.91,,47.12,,49,Övrigt enskilt företag,TRETUNNLANDSHUSEN 19-0,27494,SKURUP,,SE,,,,,,19900813,,,,active,,,,,,https://www.allabolag.se/165564036480
+SE,165564175023,,47.91,,,,49,Övrigt enskilt företag,FORNABODA 315,71191,LINDESBERG,,SE,,,,,,19910122,,,,active,,,,,,https://www.allabolag.se/165564175023
+SE,165564187531,,47.91,,,,49,Övrigt enskilt företag,BOX 19052,10432,STOCKHOLM,,SE,,,,,,19910205,,,,active,,,,,,https://www.allabolag.se/165564187531
+SE,165564201118,,47.91,,74.99,,49,Övrigt enskilt företag,MATILDEBERGSGATAN 30,43168,MÖLNDAL,,SE,,,,,,19910219,,,,active,,,,,,https://www.allabolag.se/165564201118
+SE,165564341369,,47.91,,,,49,Övrigt enskilt företag,BOX 1754,11187,STOCKHOLM,,SE,,,,,,19911008,,,,active,,,,,,https://www.allabolag.se/165564341369
+SE,165564488012,,47.91,,,,49,Övrigt enskilt företag,SVANDAMMSVÄGEN 18,52137,FALKÖPING,,SE,,,,,,19920701,,,,active,,,,,,https://www.allabolag.se/165564488012
+SE,165564763000,,47.91,,,,49,Övrigt enskilt företag,STRANDVÄGEN 49,59893,VIMMERBY,,SE,,,,,,19931119,,,,active,,,,,,https://www.allabolag.se/165564763000
+SE,165564895364,,47.91,,58.13,,49,Övrigt enskilt företag,Clemenstorget 7,22221,LUND,,SE,,,,,,19940806,,,,active,,,,,,https://www.allabolag.se/165564895364
+SE,165565025474,,47.91,,47.92;47.78;47.79,,49,Övrigt enskilt företag,TULEGATAN 39,11353,STOCKHOLM,,SE,,,,,,19950115,,,,active,,,,,,https://www.allabolag.se/165565025474
+SE,165565103016,,47.91,,,,49,Övrigt enskilt företag,STAMDIKESGATAN 8,21621,MALMÖ,,SE,,,,,,19950423,,,,active,,,,,,https://www.allabolag.se/165565103016
+SE,165565249322,,47.91,,,,49,Övrigt enskilt företag,BOX 184,75104,UPPSALA,,SE,,,,,,19950806,,,,active,,,,,,https://www.allabolag.se/165565249322
+SE,165565263034,,47.91,,,,49,Övrigt enskilt företag,ARGONGATAN 6,43153,MÖLNDAL,,SE,,,,,,19951029,,,,active,,,,,,https://www.allabolag.se/165565263034
+SE,165565267225,,47.91,,68.20,,49,Övrigt enskilt företag,SKOLGATAN 12  LGH 1101,71130,LINDESBERG,,SE,,,,,,19951112,,,,active,,,,,,https://www.allabolag.se/165565267225
+SE,165565381539,,46.61,,47.91;68.31,,49,Övrigt enskilt företag,STORGATAN 50,57832,ANEBY,,SE,,,,,,19970212,,,,active,,,,,,https://www.allabolag.se/165565381539
+SE,165565506622,,47.91,,68.20,,49,Övrigt enskilt företag,Enoch Thulins väg 13,26153,LANDSKRONA,,SE,,,,,,19971224,,,,active,,,,,,https://www.allabolag.se/165565506622
+SE,165565833059,,47.91,,81.21,,49,Övrigt enskilt företag,STORA GATAN 43,72212,VÄSTERÅS,,SE,,,,,,20000215,,,,active,,,,,,https://www.allabolag.se/165565833059
+SE,165565837738,,47.91,,47.92,,49,Övrigt enskilt företag,SVEAVÄGEN 116,11350,STOCKHOLM,,SE,,,,,,20000127,,,,active,,,,,,https://www.allabolag.se/165565837738
+SE,165565879706,,47.91,,,,49,Övrigt enskilt företag,BOX 7063,40232,GÖTEBORG,,SE,,,,,,20000314,,,,active,,,,,,https://www.allabolag.se/165565879706
+SE,165566156039,,47.91,,74.99;46.49,,49,Övrigt enskilt företag,NÄSSJÖGATAN 6,30248,HALMSTAD,,SE,,,,,,20010911,,,,9,status_code=9,,,,,https://www.allabolag.se/165566156039
+SE,165566182357,,47.91,,,,49,Övrigt enskilt företag,FABRIKSGATAN 2  BV,25474,ÖDÅKRA,,SE,,,,,,20011108,,,,active,,,,,,https://www.allabolag.se/165566182357
+SE,165566255849,,41.00,,47.91;33.12;43.12;95.29,,49,Övrigt enskilt företag,STANSTORP MIDSOMMARSTIGEN 7,24391,HÖÖR,,SE,,,,,,20020523,,,,active,,,,,,https://www.allabolag.se/165566255849
+SE,165566281449,,47.91,,,,49,Övrigt enskilt företag,DIMBO 567,64395,VINGÅKER,,SE,,,,,,20020606,,,,active,,,,,,https://www.allabolag.se/165566281449
+SE,165566297767,,47.91,,47.63;74.20,,49,Övrigt enskilt företag,RIPGATAN 11,94164,PITEÅ,,SE,,,,,,20020809,,,,active,,,,,,https://www.allabolag.se/165566297767
+SE,165566321468,,47.91,,,,49,Övrigt enskilt företag,ARGONGATAN 6 B,43153,MÖLNDAL,,SE,,,,,,20020905,,,,active,,,,,,https://www.allabolag.se/165566321468
+SE,165566419676,,47.91,,,,49,Övrigt enskilt företag,PRÅMVÄGEN 13,65216,KARLSTAD,,SE,,,,,,20030320,,,,active,,,,,,https://www.allabolag.se/165566419676
+SE,165566724901,,47.79,,47.91;81.21;47.12;82.99,,49,Övrigt enskilt företag,MELLANSTIGEN 7,57831,ANEBY,,SE,,,,,,20041216,,,,active,,,,,,https://www.allabolag.se/165566724901
+SE,165566787064,,47.91,,,,49,Övrigt enskilt företag,ECKENS VÄG 16,43333,PARTILLE,,SE,,,,,,20050331,,,,active,,,,,,https://www.allabolag.se/165566787064
+SE,165566822002,,02.10,,47.91;68.11;93.19,,49,Övrigt enskilt företag,TRÄSLÖVSVÄGEN 52,43243,VARBERG,,SE,,,,,,20050623,,,,9,status_code=9,,,,,https://www.allabolag.se/165566822002
+SE,165566905005,,47.91,,,,49,Övrigt enskilt företag,BOX 292,79127,FALUN,,SE,,,,,,20051117,,,,9,status_code=9,,,,,https://www.allabolag.se/165566905005
+SE,165566969167,,47.12,,47.91,,49,Övrigt enskilt företag,ÅSENS GÅRD 1  LÄGENHET 1,55474,JÖNKÖPING,,SE,,,,,,20060119,,,,active,,,,,,https://www.allabolag.se/165566969167
+SE,165567034540,,47.91,,,,49,Övrigt enskilt företag,TULEVÄGEN 7,18263,DJURSHOLM,,SE,,,,,,20060511,,,,active,,,,,,https://www.allabolag.se/165567034540
+SE,165567088785,,47.55,,47.91;46.83,,49,Övrigt enskilt företag,BÄCKEBOLSLYCKAN 32  NR 255,42254,HISINGS BACKA,,SE,,,,,,20060824,,,,9,status_code=9,,,,,https://www.allabolag.se/165567088785
+SE,165567235675,,47.91,,47.12;46.50;47.40,,49,Övrigt enskilt företag,TEGNÉRGATAN 13,11140,STOCKHOLM,,SE,,,,,,20070215,,,,active,,,,,,https://www.allabolag.se/165567235675
+SE,165567296396,,47.91,,82.99,,49,Övrigt enskilt företag,FOLKETSHUSVÄGEN 2,87350,VÄJA,,SE,,,,,,20070517,,,,active,,,,,,https://www.allabolag.se/165567296396
+SE,165567314421,,47.91,,,,49,Övrigt enskilt företag,SKÖNBERGAVÄGEN 4,57539,EKSJÖ,,SE,,,,,,20070614,,,,active,,,,,,https://www.allabolag.se/165567314421
+SE,165567351464,,47.91,,68.31;73.12;79.12,,49,Övrigt enskilt företag,JOHAN BANÉRS GATA 24,25440,HELSINGBORG,,SE,,,,,,20070730,,,,active,,,,,,https://www.allabolag.se/165567351464
+SE,165567376800,,47.91,,46.18,,49,Övrigt enskilt företag,SALSMÄSTAREGATAN 25,42246,HISINGS BACKA,,SE,,,,,,20070913,,,,active,,,,,,https://www.allabolag.se/165567376800
+SE,165567547673,,47.91,,,,49,Övrigt enskilt företag,BOX 405,58104,LINKÖPING,,SE,,,,,,20080403,,,,active,,,,,,https://www.allabolag.se/165567547673
+SE,165567556807,,47.27,,47.12;47.79;47.91,,49,Övrigt enskilt företag,HJALMAR BRANTINGSGATAN 7,41706,GÖTEBORG,,SE,,,,,,20080410,,,,active,,,,,,https://www.allabolag.se/165567556807
+SE,165567604060,,47.91,,47.92,,49,Övrigt enskilt företag,ORTSJÖN 126,86295,NJURUNDA,,SE,,,,,,20080626,,,,active,,,,,,https://www.allabolag.se/165567604060
+SE,165567717664,,47.91,,68.20,,49,Övrigt enskilt företag,JASMINVÄGEN 25,89151,ÖRNSKÖLDSVIK,,SE,,,,,,20081211,,,,active,,,,,,https://www.allabolag.se/165567717664
+SE,165567918494,,47.91,,,,49,Övrigt enskilt företag,TULEGATAN 16,17278,SUNDBYBERG,,SE,,,,,,20091029,,,,active,,,,,,https://www.allabolag.se/165567918494
+SE,165568054786,,88.10,,47.91;81.30,,49,Övrigt enskilt företag,LINNEAVÄGEN 30,76342,HALLSTAVIK,,SE,,,,,,20100422,,,,active,,,,,,https://www.allabolag.se/165568054786
+SE,165568097512,,68.31,,90.39;47.91;74.99;64.99,,49,Övrigt enskilt företag,LUNDAGATAN 39,11727,STOCKHOLM,,SE,,,,,,20100527,,,,active,,,,,,https://www.allabolag.se/165568097512
+SE,165568137326,,47.91,,91.30,,49,Övrigt enskilt företag,LYCKÅKERSGATAN 35,30239,HALMSTAD,,SE,,,,,,20100708,,,,active,,,,,,https://www.allabolag.se/165568137326
+SE,165568193311,,47.91,,,,49,Övrigt enskilt företag,ARGONGATAN 6,43153,MÖLNDAL,,SE,,,,,,20100923,,,,active,,,,,,https://www.allabolag.se/165568193311
+SE,165568230584,,47.91,,,,49,Övrigt enskilt företag,DATAVÄGEN 14 B,43632,ASKIM,,SE,,,,,,20101104,,,,active,,,,,,https://www.allabolag.se/165568230584
+SE,165568234933,,47.91,,,,49,Övrigt enskilt företag,ALEVÄGEN 1,29162,KRISTIANSTAD,,SE,,,,,,20101104,,,,active,,,,,,https://www.allabolag.se/165568234933
+SE,165568242837,,63.91,,47.91,,49,Övrigt enskilt företag,ALTGRÄND 1,18733,TÄBY,,SE,,,,,,20101111,,,,active,,,,,,https://www.allabolag.se/165568242837
+SE,165568256290,,47.91,,46.71;47.81;46.71,,49,Övrigt enskilt företag,HELSINGBORGSVÄGEN 27,26272,ÄNGELHOLM,,SE,,,,,,20101118,,,,active,,,,,,https://www.allabolag.se/165568256290
+SE,165568260086,,47.91,,47.92,,49,Övrigt enskilt företag,Slättängsgatan 11,23436,LOMMA,,SE,,,,,,20101118,,,,active,,,,,,https://www.allabolag.se/165568260086
+SE,165568261738,,47.91,,,,49,Övrigt enskilt företag,NYGATAN 3,65220,KARLSTAD,,SE,,,,,,20101118,,,,active,,,,,,https://www.allabolag.se/165568261738
+SE,165568386220,,46.19,,47.91;73.12,,49,Övrigt enskilt företag,ISHAVSVÄGEN 13,13649,VEGA,,SE,,,,,,20110120,,,,active,,,,,,https://www.allabolag.se/165568386220
+SE,165568396062,,47.91,,,,49,Övrigt enskilt företag,BRAHEGATAN 10  BOX 5038,11437,STOCKHOLM,,SE,,,,,,20110127,,,,9,status_code=9,,,,,https://www.allabolag.se/165568396062
+SE,165568429400,,47.91,,73.11,,49,Övrigt enskilt företag,SLAKTERIGATAN 10,72132,VÄSTERÅS,,SE,,,,,,20110224,,,,active,,,,,,https://www.allabolag.se/165568429400
+SE,165568444797,,70.20,,85.59;47.91,,49,Övrigt enskilt företag,VÄSTERSJÖVÄGEN 19,55594,JÖNKÖPING,,SE,,,,,,20110303,,,,active,,,,,,https://www.allabolag.se/165568444797
+SE,165568503675,,47.91,,,,49,Övrigt enskilt företag,STORA NYGATAN 41,11127,STOCKHOLM,,SE,,,,,,20110422,,,,active,,,,,,https://www.allabolag.se/165568503675
+SE,165568557887,,68.31,,47.91,,49,Övrigt enskilt företag,BERGHS VÄG 7,23642,HÖLLVIKEN,,SE,,,,,,20110616,,,,active,,,,,,https://www.allabolag.se/165568557887
+SE,165568572803,,47.91,,,,49,Övrigt enskilt företag,VERKSTADSGATAN 13,26271,ÄNGELHOLM,,SE,,,,,,20110630,,,,active,,,,,,https://www.allabolag.se/165568572803
+SE,165568613011,,47.91,,,,49,Övrigt enskilt företag,BOPLATSGATAN 10,21376,MALMÖ,,SE,,,,,,20110818,,,,active,,,,,,https://www.allabolag.se/165568613011
+SE,165568666555,,73.11,,47.79;47.91;47.76,,49,Övrigt enskilt företag,BÄCKELIDEN 2 B,41274,GÖTEBORG,,SE,,,,,,20111006,,,,active,,,,,,https://www.allabolag.se/165568666555
+SE,165568671886,,47.91,,62.10;79.90,,49,Övrigt enskilt företag,BJÖRKLUNDAVÄGEN 7 A,28133,HÄSSLEHOLM,,SE,,,,,,20111013,,,,active,,,,,,https://www.allabolag.se/165568671886
+SE,165568743248,,47.79,,47.91,,49,Övrigt enskilt företag,HYRINGA STÖCKGÅRDEN 3,46795,GRÄSTORP,,SE,,,,,,20111208,,,,active,,,,,,https://www.allabolag.se/165568743248
+SE,165568783038,,71.12,,47.82;47.91;47.12,,49,Övrigt enskilt företag,BRUNNEHAGEN 15 B,41747,GÖTEBORG,,SE,,,,,,20111223,,,,9,status_code=9,,,,,https://www.allabolag.se/165568783038
+SE,165568783947,,62.20,,47.91;62.10,,49,Övrigt enskilt företag,FALKENBERGSVÄGEN 21,85732,SUNDSVALL,,SE,,,,,,20111223,,,,active,,,,,,https://www.allabolag.se/165568783947
+SE,165568884661,,41.00,,47.91,,49,Övrigt enskilt företag,ÖRNSTIGEN 23,14444,RÖNNINGE,,SE,,,,,,20120322,,,,active,,,,,,https://www.allabolag.se/165568884661
+SE,165569024549,,47.92,,47.79;47.91,,49,Övrigt enskilt företag,FORMVÄGEN 3  BV,90621,UMEÅ,,SE,,,,,,20120830,,,,active,,,,,,https://www.allabolag.se/165569024549
+SE,165569103301,,47.91,,,,49,Övrigt enskilt företag,SANDBÄCKSVÄGEN 8 E,27533,SJÖBO,,SE,,,,,,20121115,,,,active,,,,,,https://www.allabolag.se/165569103301
+SE,165569105850,,47.77,,47.79;46.90;47.91,,49,Övrigt enskilt företag,STUREVÄGEN 1 A,13338,SALTSJÖBADEN,,SE,,,,,,20121115,,,,active,,,,,,https://www.allabolag.se/165569105850
+SE,165569110959,,47.91,,81.21,,49,Övrigt enskilt företag,MALSTA-EKEBYVÄGEN 14,76171,NORRTÄLJE,,SE,,,,,,20121122,,,,active,,,,,,https://www.allabolag.se/165569110959
+SE,165569170151,,86.93,,47.91;74.12,,49,Övrigt enskilt företag,KÅLLANDSÖ GRANÅS 1,53199,LIDKÖPING,,SE,,,,,,20121229,,,,active,,,,,,https://www.allabolag.se/165569170151
+SE,165569274367,,47.91,,,,49,Övrigt enskilt företag,VERKSTADSGATAN 11,26339,HÖGANÄS,,SE,,,,,,20130330,,,,active,,,,,,https://www.allabolag.se/165569274367
+SE,165569285389,,47.91,,,,49,Övrigt enskilt företag,BOX 1244,70112,ÖREBRO,,SE,,,,,,20130414,,,,active,,,,,,https://www.allabolag.se/165569285389
+SE,165569401184,,47.79,,47.91;81.21,,49,Övrigt enskilt företag,TJALMARGATAN 4,83145,ÖSTERSUND,,SE,,,,,,20130822,,,,active,,,,,,https://www.allabolag.se/165569401184
+SE,165569403727,,47.91,,46.18,,49,Övrigt enskilt företag,POLHEMSGATAN 28,39239,KALMAR,,SE,,,,,,20130829,,,,active,,,,,,https://www.allabolag.se/165569403727
+SE,165569405334,,47.91,,70.20;47.27;85.59,,49,Övrigt enskilt företag,STRÅKVÄGEN 33,19143,SOLLENTUNA,,SE,,,,,,20130829,,,,active,,,,,,https://www.allabolag.se/165569405334
+SE,165569420457,,47.91,,,,49,Övrigt enskilt företag,SEDELVÄGEN 7,89430,SJÄLEVAD,,SE,,,,,,20130913,,,,active,,,,,,https://www.allabolag.se/165569420457
+SE,165569427379,,47.91,,,,49,Övrigt enskilt företag,VERKSTADSGATAN 4,85633,SUNDSVALL,,SE,,,,,,20130919,,,,active,,,,,,https://www.allabolag.se/165569427379
+SE,165569473993,,47.91,,,,49,Övrigt enskilt företag,BOX 7382,18715,TÄBY,,SE,,,,,,20131107,,,,active,,,,,,https://www.allabolag.se/165569473993
+SE,165569487969,,46.64,,81.10;43.24;68.32;47.91,,49,Övrigt enskilt företag,HUSARGATAN 1,97631,LULEÅ,,SE,,,,,,20131114,,,,active,,,,,,https://www.allabolag.se/165569487969
+SE,165569652745,,62.20,,70.20;64.99;47.91;68.20,,49,Övrigt enskilt företag,GRIBBYLUNDSVÄGEN 112 A,18768,TÄBY,,SE,,,,,,20140313,,,,active,,,,,,https://www.allabolag.se/165569652745
+SE,165569711756,,47.91,,47.92;47.12;73.11;47.62,,49,Övrigt enskilt företag,RÖNNBÄRSVÄGEN 17,71133,LINDESBERG,,SE,,,,,,20140515,,,,active,,,,,,https://www.allabolag.se/165569711756
+SE,165569754889,,47.91,,47.12;47.92,,49,Övrigt enskilt företag,BÄLINGE-SVISTA 55,75593,UPPSALA,,SE,,,,,,20140626,,,,active,,,,,,https://www.allabolag.se/165569754889
+SE,165569868929,,47.78,,47.52;47.62;47.91;94.99,,49,Övrigt enskilt företag,KÄLLARVALVSGATAN 4,59150,MOTALA,,SE,,,,,,20141023,,,,active,,,,,,https://www.allabolag.se/165569868929
+SE,165569893703,,47.91,,,,49,Övrigt enskilt företag,FÄLTMÄTARGATAN 2,72135,VÄSTERÅS,,SE,,,,,,20141106,,,,active,,,,,,https://www.allabolag.se/165569893703
+SE,165569995615,,85.51,,70.20;47.91,,49,Övrigt enskilt företag,BONADSVÄGEN 33,75757,UPPSALA,,SE,,,,,,20150108,,,,active,,,,,,https://www.allabolag.se/165569995615
+SE,165569998528,,47.91,,62.10,,49,Övrigt enskilt företag,IDÖGATAN 39 B,58278,LINKÖPING,,SE,,,,,,20150108,,,,active,,,,,,https://www.allabolag.se/165569998528
+SE,165590127071,,47.91,,,,49,Övrigt enskilt företag,GÅRDSFOGDEVÄGEN 16,16867,BROMMA,,SE,,,,,,20150507,,,,active,,,,,,https://www.allabolag.se/165590127071
+SE,165590224506,,47.91,,46.18,,49,Övrigt enskilt företag,MASKINVÄGEN 27,97254,LULEÅ,,SE,,,,,,20150813,,,,active,,,,,,https://www.allabolag.se/165590224506
+SE,165590228994,,47.91,,,,49,Övrigt enskilt företag,SKATTEGÄRDE 19,44338,LERUM,,SE,,,,,,20150813,,,,active,,,,,,https://www.allabolag.se/165590228994
+SE,165590257381,,86.95,,49.41;47.91,,49,Övrigt enskilt företag,LOVISEFARMSVÄGEN 205-25,27494,SKURUP,,SE,,,,,,20150910,,,,active,,,,,,https://www.allabolag.se/165590257381
+SE,165590280698,,47.91,,,,49,Övrigt enskilt företag,RAKERED RUSTHÅLL 1,58393,VIKINGSTAD,,SE,,,,,,20151001,,,,active,,,,,,https://www.allabolag.se/165590280698
+SE,165590309521,,68.11,,47.91,,49,Övrigt enskilt företag,ÅKAREGATAN 5,75454,UPPSALA,,SE,,,,,,20151022,,,,active,,,,,,https://www.allabolag.se/165590309521
+SE,165590350467,,70.20,,56.21;47.78;47.91,,49,Övrigt enskilt företag,DROTTNINGVÄGEN 18,13237,SALTSJÖ-BOO,,SE,,,,,,20151112,,,,active,,,,,,https://www.allabolag.se/165590350467
+SE,165590378740,,47.92,,47.12;47.91,,49,Övrigt enskilt företag,RÄFSTYLLA 33,78194,BORLÄNGE,,SE,,,,,,20151203,,,,active,,,,,,https://www.allabolag.se/165590378740
+SE,165590487970,,46.23,,47.91,,49,Övrigt enskilt företag,BOX 20501,16102,BROMMA,,SE,,,,,,20160128,,,,active,,,,,,https://www.allabolag.se/165590487970
+SE,165590496807,,47.91,,66.22;93.19,,49,Övrigt enskilt företag,SKEPPARGATAN 92,11530,STOCKHOLM,,SE,,,,,,20160205,,,,active,,,,,,https://www.allabolag.se/165590496807
+SE,165590552435,,47.91,,68.20,,49,Övrigt enskilt företag,HENRIKSBERG 104,74791,ALUNDA,,SE,,,,,,20160331,,,,active,,,,,,https://www.allabolag.se/165590552435
+SE,165590618020,,47.91,,,,49,Övrigt enskilt företag,VITSIPPEGATAN 1,27150,YSTAD,,SE,,,,,,20160505,,,,active,,,,,,https://www.allabolag.se/165590618020
+SE,165590828850,,47.79,,81.21;81.23;47.91,,49,Övrigt enskilt företag,KYRKGATAN 29,83150,ÖSTERSUND,,SE,,,,,,20161103,,,,active,,,,,,https://www.allabolag.se/165590828850
+SE,165590894936,,32.12,,28.29;47.91;77.39;32.99,,49,Övrigt enskilt företag,MÖRBYHÖJDEN 21  LGH 1602,18232,DANDERYD,,SE,,,,,,20161208,,,,active,,,,,,https://www.allabolag.se/165590894936
+SE,165590921275,,47.81,,47.91,,49,Övrigt enskilt företag,TORSVÄGEN 26,31146,FALKENBERG,,SE,,,,,,20161229,,,,active,,,,,,https://www.allabolag.se/165590921275
+SE,165590941745,,47.63,,46.49;47.91,,49,Övrigt enskilt företag,SKÄRLÖTA GRÄSLINGE,60599,NORRKÖPING,,SE,,,,,,20161229,,,,active,,,,,,https://www.allabolag.se/165590941745
+SE,165591151120,,47.91,,47.92;70.20,,49,Övrigt enskilt företag,TRÄDGÅRDSGATAN 5  KV,64133,KATRINEHOLM,,SE,,,,,,20170615,,,,9,status_code=9,,,,,https://www.allabolag.se/165591151120
+SE,165591174023,,47.91,,,,49,Övrigt enskilt företag,SNÅRVINDEVÄGEN 85,16574,HÄSSELBY,,SE,,,,,,20170629,,,,active,,,,,,https://www.allabolag.se/165591174023
+SE,165591179956,,78.10,,70.20;73.11;47.91;64.99,,49,Övrigt enskilt företag,DAHLBERGSVÄGEN 4,13460,INGARÖ,,SE,,,,,,20170706,,,,active,,,,,,https://www.allabolag.se/165591179956
+SE,165591181432,,47.91,,68.20,,49,Övrigt enskilt företag,BARON RAPPES VÄG 28,36341,BRAÅS,,SE,,,,,,20170706,,,,active,,,,,,https://www.allabolag.se/165591181432
+SE,165591201974,,47.12,,47.91,,49,Övrigt enskilt företag,SAGBÄCKSVÄGEN 5,43731,LINDOME,,SE,,,,,,20170727,,,,active,,,,,,https://www.allabolag.se/165591201974
+SE,165591299556,,62.10,,70.20;47.91,,49,Övrigt enskilt företag,STRÖMSUNDSGATAN 14,16264,VÄLLINGBY,,SE,,,,,,20171019,,,,active,,,,,,https://www.allabolag.se/165591299556
+SE,165591330484,,47.91,,93.19;96.99;01.48,,49,Övrigt enskilt företag,ISBERGA SÄTERI,33391,SMÅLANDSSTENAR,,SE,,,,,,20171109,,,,active,,,,,,https://www.allabolag.se/165591330484
+SE,165591384697,,47.91,,,,49,Övrigt enskilt företag,FORSBACKA 120,66291,ÅMÅL,,SE,,,,,,20171214,,,,active,,,,,,https://www.allabolag.se/165591384697
+SE,165591509723,,47.91,,47.12,,49,Övrigt enskilt företag,NORRA KYVIKSVÄGEN 38,42931,KULLAVIK,,SE,,,,,,20180301,,,,active,,,,,,https://www.allabolag.se/165591509723
+SE,165591524086,,47.91,,90.12,,49,Övrigt enskilt företag,BJÖRNBÄRSVÄGEN 15 A,13562,TYRESÖ,,SE,,,,,,20180315,,,,active,,,,,,https://www.allabolag.se/165591524086
+SE,165591707459,,47.91,,,,49,Övrigt enskilt företag,GRÅBOGATAN 7 A,56143,HUSKVARNA,,SE,,,,,,20180913,,,,active,,,,,,https://www.allabolag.se/165591707459
+SE,165591797278,,47.91,,90.20;78.20;62.20,,49,Övrigt enskilt företag,KIVRA: 559179-7278,10631,STOCKHOLM,,SE,,,,,,20181114,,,,active,,,,,,https://www.allabolag.se/165591797278
+SE,165591884878,,47.91,,82.99,,49,Övrigt enskilt företag,NOREVÄGEN 4,68360,EKSHÄRAD,,SE,,,,,,20181229,,,,active,,,,,,https://www.allabolag.se/165591884878
+SE,165591912711,,47.91,,,,49,Övrigt enskilt företag,RÖNNINGEVÄGEN 4 A,82434,HUDIKSVALL,,SE,,,,,,20190117,,,,active,,,,,,https://www.allabolag.se/165591912711
+SE,165591935845,,96.99,,47.91,,49,Övrigt enskilt företag,KAKNÄSVÄGEN 74,11527,STOCKHOLM,,SE,,,,,,20190207,,,,active,,,,,,https://www.allabolag.se/165591935845
+SE,165591987499,,32.12,,95.29;32.99;47.91,,49,Övrigt enskilt företag,BJÖRNGÅRDSGATAN 1 C,11852,STOCKHOLM,,SE,,,,,,20190314,,,,active,,,,,,https://www.allabolag.se/165591987499
+SE,165592127608,,47.91,,46.90;33.12;46.64;78.20,,49,Övrigt enskilt företag,RÖNÅSVÄGEN 7,27595,SJÖBO,,SE,,,,,,20190718,,,,active,,,,,,https://www.allabolag.se/165592127608
+SE,165592131568,,47.12,,73.11;74.13;47.91,,49,Övrigt enskilt företag,STUREGATAN 12,11436,STOCKHOLM,,SE,,,,,,20190724,,,,active,,,,,,https://www.allabolag.se/165592131568
+SE,165592144702,,47.91,,,,49,Övrigt enskilt företag,KÖPING-HULTGATAN 2,70363,ÖREBRO,,SE,,,,,,20190807,,,,active,,,,,,https://www.allabolag.se/165592144702
+SE,165592151467,,47.81,,47.91;73.11,,49,Övrigt enskilt företag,GAFFELSEGLET 25,13656,VEGA,,SE,,,,,,20190814,,,,active,,,,,,https://www.allabolag.se/165592151467
+SE,165592176845,,47.91,,70.20,,49,Övrigt enskilt företag,HARBROVÄGEN 28,14751,TUMBA,,SE,,,,,,20190911,,,,active,,,,,,https://www.allabolag.se/165592176845
+SE,165592217391,,47.91,,,,49,Övrigt enskilt företag,KÖPSVÄNGEN 10,16867,BROMMA,,SE,,,,,,20191009,,,,active,,,,,,https://www.allabolag.se/165592217391
+SE,165592230394,,47.91,,68.31,,49,Övrigt enskilt företag,BOX 6008,10231,STOCKHOLM,,SE,,,,,,20191014,,,,9,status_code=9,,,,,https://www.allabolag.se/165592230394
+SE,165592241193,,46.19,,47.63;47.81;47.91;47.63,,49,Övrigt enskilt företag,SOLVÄGEN 19,18352,TÄBY,,SE,,,,,,20191101,,,,active,,,,,,https://www.allabolag.se/165592241193
+SE,165592294424,,96.99,,85.59;62.10;47.91;74.12,,49,Övrigt enskilt företag,GLIMMERVÄGEN 23,19162,SOLLENTUNA,,SE,,,,,,20191206,,,,active,,,,,,https://www.allabolag.se/165592294424
+SE,165592309735,,47.91,,70.20,,49,Övrigt enskilt företag,VIBYVÄGEN 17,15591,NYKVARN,,SE,,,,,,20191213,,,,active,,,,,,https://www.allabolag.se/165592309735
+SE,165592322589,,47.91,,,,49,Övrigt enskilt företag,GALOPPVÄGEN 3,18364,TÄBY,,SE,,,,,,20191220,,,,active,,,,,,https://www.allabolag.se/165592322589
+SE,165592344559,,47.91,,,,49,Övrigt enskilt företag,VERKSTADSGATAN 2,30262,HALMSTAD,,SE,,,,,,20200103,,,,active,,,,,,https://www.allabolag.se/165592344559
+SE,165592449143,,49.41,,46.44;49.33;78.20;47.91,,49,Övrigt enskilt företag,PRÄSTGÅRDSVÄGEN 40  LGH 1102,15161,SÖDERTÄLJE,,SE,,,,,,20200228,,,,active,,,,,,https://www.allabolag.se/165592449143
+SE,165592460421,,47.91,,47.92;46.18;47.81;46.71,,49,Övrigt enskilt företag,LINTA GÅRDSVÄG 5 A,16874,BROMMA,,SE,,,,,,20200306,,,,active,,,,,,https://www.allabolag.se/165592460421
+SE,165592477946,,71.12,,47.91;41.00;47.24;64.99,,49,Övrigt enskilt företag,FÅRTICKSGATAN 26,74945,ENKÖPING,,SE,,,,,,20200313,,,,active,,,,,,https://www.allabolag.se/165592477946
+SE,165592531189,,43.21,,43.32;47.91;33.19,,49,Övrigt enskilt företag,SAND 106,90422,UMEÅ,,SE,,,,,,20200424,,,,active,,,,,,https://www.allabolag.se/165592531189
+SE,165592605256,,47.71,,47.91;58.29;73.12,,49,Övrigt enskilt företag,SWEDENBORGSGATAN 2,11848,STOCKHOLM,,SE,,,,,,20200626,,,,active,,,,,,https://www.allabolag.se/165592605256
+SE,165592663412,,90.20,,85.52;47.78;47.91,,49,Övrigt enskilt företag,HÄGERSTENSVÄGEN 160,12653,HÄGERSTEN,,SE,,,,,,20200814,,,,active,,,,,,https://www.allabolag.se/165592663412
+SE,165592762040,,73.11,,47.91;70.20,,49,Övrigt enskilt företag,ÖSTERGÅRDEN 38,18637,VALLENTUNA,,SE,,,,,,20201016,,,,active,,,,,,https://www.allabolag.se/165592762040
+SE,165592793599,,74.99,,01.13;47.91,,49,Övrigt enskilt företag,KOPPAREBYGD 53,34395,ÄLMHULT,,SE,,,,,,20201030,,,,active,,,,,,https://www.allabolag.se/165592793599
+SE,165592802259,,43.32,,71.12;71.12;73.11;47.91,,49,Övrigt enskilt företag,VEDAN 3,13793,TUNGELSTA,,SE,,,,,,20201106,,,,active,,,,,,https://www.allabolag.se/165592802259
+SE,165592805906,,47.91,,,,49,Övrigt enskilt företag,STORMGATAN 20,65221,KARLSTAD,,SE,,,,,,20201106,,,,active,,,,,,https://www.allabolag.se/165592805906
+SE,165592881121,,47.91,,,,49,Övrigt enskilt företag,FOGSVANSEN 14,24732,SÖDRA SANDBY,,SE,,,,,,20201211,,,,active,,,,,,https://www.allabolag.se/165592881121
+SE,165592881907,,71.12,,52.26;62.10;47.91,,49,Övrigt enskilt företag,NORAVÄGEN 226,69192,GRANBERGSDAL,,SE,,,,,,20201211,,,,active,,,,,,https://www.allabolag.se/165592881907
+SE,165592928476,,70.20,,47.91,,49,Övrigt enskilt företag,LÖVÄNGSVÄGEN 2,25482,HELSINGBORG,,SE,,,,,,20201223,,,,active,,,,,,https://www.allabolag.se/165592928476
+SE,165592953615,,47.91,,73.12,,49,Övrigt enskilt företag,SVANÅALLÉN 10 B LGH 1002,70232,ÖREBRO,,SE,,,,,,20210108,,,,active,,,,,,https://www.allabolag.se/165592953615
+SE,165592955073,,47.91,,62.10;73.12,,49,Övrigt enskilt företag,SANKT PAULSGATAN 22 A,11848,STOCKHOLM,,SE,,,,,,20210108,,,,active,,,,,,https://www.allabolag.se/165592955073
+SE,165592955941,,62.20,,02.10;47.91;93.19,,49,Övrigt enskilt företag,SKÖNVIKSVÄGEN 11,69144,KARLSKOGA,,SE,,,,,,20210108,,,,active,,,,,,https://www.allabolag.se/165592955941
+SE,165593020976,,47.91,,,,49,Övrigt enskilt företag,FABRIKSGATAN 7,31130,FALKENBERG,,SE,,,,,,20210219,,,,active,,,,,,https://www.allabolag.se/165593020976
+SE,165593065484,,47.91,,,,49,Övrigt enskilt företag,RONNIE NYHOLM ÄNGESVIKSVÄGGEN 89 HAMMARLAND,00000,UTLANDET,,SE,,,,,,20210312,,,,active,,,,,,https://www.allabolag.se/165593065484
+SE,165593122434,,47.79,,47.79;47.91,,49,Övrigt enskilt företag,HEDGATAN 8,64260,MALMKÖPING,,SE,,,,,,20210416,,,,active,,,,,,https://www.allabolag.se/165593122434
+SE,165593122764,,47.91,,,,49,Övrigt enskilt företag,HEMBYGDSGATAN 5 D,82832,EDSBYN,,SE,,,,,,20210416,,,,active,,,,,,https://www.allabolag.se/165593122764
+SE,165593124869,,47.75,,47.91;47.77,,49,Övrigt enskilt företag,KILOWATTVÄGEN 12,13640,HANDEN,,SE,,,,,,20210416,,,,active,,,,,,https://www.allabolag.se/165593124869
+SE,165593128043,,47.63,,47.91;47.76;47.12;46.38,,49,Övrigt enskilt företag,VITSIPPSGATAN 5,69472,ÖSTANSJÖ,,SE,,,,,,20210423,,,,9,status_code=9,,,,,https://www.allabolag.se/165593128043
+SE,165593131013,,47.92,,47.81;52.32;77.11;47.91,,49,Övrigt enskilt företag,STENBACKEVÄGEN 6,70244,ÖREBRO,,SE,,,,,,20210423,,,,active,,,,,,https://www.allabolag.se/165593131013
+SE,165593154197,,47.91,,,,49,Övrigt enskilt företag,KOLVIKSTERRASSEN 18,13933,VÄRMDÖ,,SE,,,,,,20210507,,,,active,,,,,,https://www.allabolag.se/165593154197
+SE,165593157968,,46.43,,47.91;69.20;96.22,,49,Övrigt enskilt företag,BLOMSTERGATAN 13,72225,VÄSTERÅS,,SE,,,,,,20210507,,,,active,,,,,,https://www.allabolag.se/165593157968
+SE,165593179053,,47.21,,46.31;47.91,,49,Övrigt enskilt företag,ÅSBACKSVÄGEN 1 B,19452,UPPLANDS VÄSBY,,SE,,,,,,20210521,,,,active,,,,,,https://www.allabolag.se/165593179053
+SE,165593203093,,47.91,,47.81;43.34,,49,Övrigt enskilt företag,PETERSBURGSVÄGEN 14,45190,UDDEVALLA,,SE,,,,,,20210604,,,,active,,,,,,https://www.allabolag.se/165593203093
+SE,165593205379,,46.49,,47.91,,49,Övrigt enskilt företag,RUNSTENSVÄGEN 2,12352,FARSTA,,SE,,,,,,20210604,,,,active,,,,,,https://www.allabolag.se/165593205379
+SE,165593237943,,47.91,,,,49,Övrigt enskilt företag,ÖSTRA ZINKGATAN 3,27139,YSTAD,,SE,,,,,,20210624,,,,active,,,,,,https://www.allabolag.se/165593237943
+SE,165593256802,,47.91,,,,49,Övrigt enskilt företag,BONDEGATAN 74 A,11633,STOCKHOLM,,SE,,,,,,20210702,,,,active,,,,,,https://www.allabolag.se/165593256802
+SE,165593280984,,47.91,,,,49,Övrigt enskilt företag,LINNÉGATAN 21,60223,NORRKÖPING,,SE,,,,,,20210723,,,,active,,,,,,https://www.allabolag.se/165593280984
+SE,165593378044,,47.12,,47.91;47.69,,49,Övrigt enskilt företag,KILGATAN 19,45633,KUNGSHAMN,,SE,,,,,,20211001,,,,active,,,,,,https://www.allabolag.se/165593378044
+SE,165593383457,,93.13,,85.51;47.24;47.91;85.59,,49,Övrigt enskilt företag,BRUNNSVÄGEN 32,53372,LUNDSBRUNN,,SE,,,,,,20211008,,,,active,,,,,,https://www.allabolag.se/165593383457
+SE,165593398752,,46.90,,47.91;64.99;85.69,,49,Övrigt enskilt företag,BOX 25,23121,TRELLEBORG,,SE,,,,,,20211015,,,,active,,,,,,https://www.allabolag.se/165593398752
+SE,165593421539,,62.20,,85.59;32.40;47.91;58.21,,49,Övrigt enskilt företag,ÄNGAVÄGEN 7 B,23536,VELLINGE,,SE,,,,,,20211022,,,,active,,,,,,https://www.allabolag.se/165593421539
+SE,165593429623,,46.90,,47.91;49.41,,49,Övrigt enskilt företag,KORSÅSLIDEN 8,42147,VÄSTRA FRÖLUNDA,,SE,,,,,,20211029,,,,active,,,,,,https://www.allabolag.se/165593429623
+SE,165593430928,,47.91,,,,49,Övrigt enskilt företag,Okänd adress,00000,OKÄND,,SE,,,,,,20211029,,,,active,,,,,,https://www.allabolag.se/165593430928
+SE,165593444317,,47.91,,,,49,Övrigt enskilt företag,HORNSGATAN 12,97236,LULEÅ,,SE,,,,,,20211105,,,,active,,,,,,https://www.allabolag.se/165593444317
+SE,165593477853,,74.13,,47.91,,49,Övrigt enskilt företag,NORRTULLSGATAN 67,11345,STOCKHOLM,,SE,,,,,,20211126,,,,active,,,,,,https://www.allabolag.se/165593477853
+SE,165593484156,,81.22,,70.20;47.91,,49,Övrigt enskilt företag,ELVAVÄGEN 5,21851,KLAGSHAMN,,SE,,,,,,20211126,,,,active,,,,,,https://www.allabolag.se/165593484156
+SE,165593577058,,96.99,,47.91,,49,Övrigt enskilt företag,BOX 8320,40320,GÖTEBORG,,SE,,,,,,20220103,,,,active,,,,,,https://www.allabolag.se/165593577058
+SE,165593591869,,47.91,,32.99;70.20,,49,Övrigt enskilt företag,NÄCKROSSTIGEN 11,56733,VAGGERYD,,SE,,,,,,20220114,,,,active,,,,,,https://www.allabolag.se/165593591869
+SE,165593594905,,22.26,,47.91;32.99,,49,Övrigt enskilt företag,BLÅREGNSVÄGEN 6,24544,STAFFANSTORP,,SE,,,,,,20220114,,,,active,,,,,,https://www.allabolag.se/165593594905
+SE,165593597114,,59.11,,47.91,,49,Övrigt enskilt företag,LOVÄGEN 1,74635,BÅLSTA,,SE,,,,,,20220114,,,,active,,,,,,https://www.allabolag.se/165593597114
+SE,165593625089,,41.00,,47.21;47.91,,49,Övrigt enskilt företag,LILLETUMMENS VÄG 34,42341,TORSLANDA,,SE,,,,,,20220128,,,,9,status_code=9,,,,,https://www.allabolag.se/165593625089
+SE,165593636177,,47.91,,,,49,Övrigt enskilt företag,BORGGATAN 22,23233,ARLÖV,,SE,,,,,,20220204,,,,active,,,,,,https://www.allabolag.se/165593636177
+SE,165593643959,,85.51,,93.19;70.20;47.91,,49,Övrigt enskilt företag,SANDHAMNSGATAN 23,11560,STOCKHOLM,,SE,,,,,,20220211,,,,active,,,,,,https://www.allabolag.se/165593643959
+SE,165593686693,,47.91,,49.42;81.21,,49,Övrigt enskilt företag,SULETORP 4,36493,ALSTERMO,,SE,,,,,,20220304,,,,active,,,,,,https://www.allabolag.se/165593686693
+SE,165593699928,,73.12,,47.91,,49,Övrigt enskilt företag,TACITUSVÄGEN 16,16856,BROMMA,,SE,,,,,,20220311,,,,active,,,,,,https://www.allabolag.se/165593699928
+SE,165593815649,,47.91,,47.55;74.13,,49,Övrigt enskilt företag,BÖTTESTAD NORRGÅRD,59597,MANTORP,,SE,,,,,,20220520,,,,active,,,,,,https://www.allabolag.se/165593815649
+SE,165593837585,,47.91,,,,49,Övrigt enskilt företag,HORNSGATAN 12,97236,LULEÅ,,SE,,,,,,20220610,,,,active,,,,,,https://www.allabolag.se/165593837585
+SE,165593883050,,47.91,,,,49,Övrigt enskilt företag,GUBBEROGATAN 20,41663,GÖTEBORG,,SE,,,,,,20220708,,,,active,,,,,,https://www.allabolag.se/165593883050
+SE,165593909111,,85.51,,93.19;70.20;96.99;47.91,,49,Övrigt enskilt företag,STRÅKVÄGEN 33,19143,SOLLENTUNA,,SE,,,,,,20220729,,,,active,,,,,,https://www.allabolag.se/165593909111
+SE,165593944464,,47.91,,,,49,Övrigt enskilt företag,NORRGÅRDSGATAN 9 A,68635,SUNNE,,SE,,,,,,20220902,,,,active,,,,,,https://www.allabolag.se/165593944464
+SE,165593946246,,47.91,,,,49,Övrigt enskilt företag,STRANDVÄGEN 22,18260,DJURSHOLM,,SE,,,,,,20220902,,,,active,,,,,,https://www.allabolag.se/165593946246
+SE,165594012857,,47.91,,47.92;63.91;73.11;82.99,,49,Övrigt enskilt företag,SKYTTEVÄGEN 18 A,13336,SALTSJÖBADEN,,SE,,,,,,20221014,,,,active,,,,,,https://www.allabolag.se/165594012857
+SE,165594018946,,70.20,,85.59;85.69;47.91,,49,Övrigt enskilt företag,BYTAREGATAN 4 D,22222,LUND,,SE,,,,,,20221021,,,,active,,,,,,https://www.allabolag.se/165594018946
+SE,165594102211,,47.91,,47.92,,49,Övrigt enskilt företag,RINKVÄGEN 2,66992,DEJE,,SE,,,,,,20221209,,,,active,,,,,,https://www.allabolag.se/165594102211
+SE,165594120197,,47.92,,38.11;47.91;47.12;49.42,,49,Övrigt enskilt företag,PL 5297,28192,HÄSSLEHOLM,,SE,,,,,,20221216,,,,active,,,,,,https://www.allabolag.se/165594120197
+SE,165594138249,,47.91,,,,49,Övrigt enskilt företag,VERKSTADSGATAN 2,30262,HALMSTAD,,SE,,,,,,20221223,,,,active,,,,,,https://www.allabolag.se/165594138249
+SE,165594138447,,47.91,,,,49,Övrigt enskilt företag,FLYGHAMNSLYCKAN 4,42338,TORSLANDA,,SE,,,,,,20221223,,,,active,,,,,,https://www.allabolag.se/165594138447
+SE,165594202417,,73.11,,47.91;62.10,,49,Övrigt enskilt företag,NYBOHOVSBACKEN 72,11764,STOCKHOLM,,SE,,,,,,20230203,,,,active,,,,,,https://www.allabolag.se/165594202417
+SE,165594232281,,47.91,,,,49,Övrigt enskilt företag,ELEKTROGATAN 10,17154,SOLNA,,SE,,,,,,20230224,,,,active,,,,,,https://www.allabolag.se/165594232281
+SE,165594236266,,47.12,,46.47;47.91;46.44,,49,Övrigt enskilt företag,ALEHAGSGATAN 3,53133,LIDKÖPING,,SE,,,,,,20230224,,,,active,,,,,,https://www.allabolag.se/165594236266
+SE,165594246596,,73.11,,47.91;70.20,,49,Övrigt enskilt företag,BOX 511,11674,STOCKHOLM,,SE,,,,,,20230303,,,,active,,,,,,https://www.allabolag.se/165594246596
+SE,165594251141,,47.12,,41.00;47.79;43.99;47.91,,49,Övrigt enskilt företag,SÖDRA PROMENADEN 135 A,60231,NORRKÖPING,,SE,,,,,,20230310,,,,active,,,,,,https://www.allabolag.se/165594251141
+SE,165594254707,,47.91,,46.87;70.20,,49,Övrigt enskilt företag,VANSÖ ASKARE GÅRD 3,64592,STRÄNGNÄS,,SE,,,,,,20230310,,,,active,,,,,,https://www.allabolag.se/165594254707
+SE,165594262114,,47.91,,63.91;64.99;73.12,,49,Övrigt enskilt företag,RIDDARGATAN 35,11457,STOCKHOLM,,SE,,,,,,20230317,,,,active,,,,,,https://www.allabolag.se/165594262114
+SE,165594275330,,47.91,,,,49,Övrigt enskilt företag,SVEAVÄGEN 45,11134,STOCKHOLM,,SE,,,,,,20230324,,,,active,,,,,,https://www.allabolag.se/165594275330
+SE,165594302738,,47.12,,32.99;47.78;47.91,,49,Övrigt enskilt företag,TIMOTEJVÄGEN 70,19269,SOLLENTUNA,,SE,,,,,,20230414,,,,active,,,,,,https://www.allabolag.se/165594302738
+SE,165594315375,,47.61,,47.71;47.91;47.55;47.12,,49,Övrigt enskilt företag,MARGARETAVÄGEN 50 C,74144,KNIVSTA,,SE,,,,,,20230428,,,,active,,,,,,https://www.allabolag.se/165594315375
+SE,165594329756,,47.91,,,,49,Övrigt enskilt företag,SMEDSGRÄND 2 A,75320,UPPSALA,,SE,,,,,,20230505,,,,active,,,,,,https://www.allabolag.se/165594329756
+SE,165594341017,,73.11,,47.12;59.11;74.20;47.91,,49,Övrigt enskilt företag,TEGNÉRGATAN 5 B,72334,VÄSTERÅS,,SE,,,,,,20230519,,,,active,,,,,,https://www.allabolag.se/165594341017
+SE,165594346081,,47.91,,47.52;47.92;46.71;47.81,,49,Övrigt enskilt företag,PRÄSTGÅRDSGATAN 10,17232,SUNDBYBERG,,SE,,,,,,20230519,,,,active,,,,,,https://www.allabolag.se/165594346081
+SE,165594357500,,47.91,,,,49,Övrigt enskilt företag,KINDSVÄGEN 44,51250,SVENLJUNGA,,SE,,,,,,20230526,,,,active,,,,,,https://www.allabolag.se/165594357500
+SE,165594374364,,47.91,,,,49,Övrigt enskilt företag,STENRÖSVÄGEN 3,75266,UPPSALA,,SE,,,,,,20230609,,,,active,,,,,,https://www.allabolag.se/165594374364
+SE,165594377896,,64.99,,47.91;70.20,,49,Övrigt enskilt företag,MJÄLLBY LJUNGAVÄGEN 211,29494,SÖLVESBORG,,SE,,,,,,20230616,,,,active,,,,,,https://www.allabolag.se/165594377896
+SE,165594385485,,47.91,,,,49,Övrigt enskilt företag,SANKT ERIKSGATAN 63 B,11234,STOCKHOLM,,SE,,,,,,20230622,,,,active,,,,,,https://www.allabolag.se/165594385485
+SE,165594426677,,47.91,,,,49,Övrigt enskilt företag,NÄVERTORPSGATAN 8,64150,KATRINEHOLM,,SE,,,,,,20230728,,,,active,,,,,,https://www.allabolag.se/165594426677
+SE,165594431297,,85.59,,47.71;47.91;47.63;47.71,,49,Övrigt enskilt företag,VÄSTRA HAGENVÄGEN 41,43992,ONSALA,,SE,,,,,,20230804,,,,active,,,,,,https://www.allabolag.se/165594431297
+SE,165594474503,,90.20,,47.91;93.29,,49,Övrigt enskilt företag,STAMPGATAN 46  LGH 1504,41101,GÖTEBORG,,SE,,,,,,20230908,,,,active,,,,,,https://www.allabolag.se/165594474503
+SE,165594512427,,47.91,,,,49,Övrigt enskilt företag,KONTRABASGATAN 9,42150,VÄSTRA FRÖLUNDA,,SE,,,,,,20231006,,,,active,,,,,,https://www.allabolag.se/165594512427
+SE,165594573197,,47.92,,47.91;47.11;46.71;96.22,,49,Övrigt enskilt företag,OBERGA 2 A,57397,TRANÅS,,SE,,,,,,20231117,,,,active,,,,,,https://www.allabolag.se/165594573197
+SE,165594593773,,47.91,,70.20,,49,Övrigt enskilt företag,BOSTÄLLSGATAN 57 B,58331,LINKÖPING,,SE,,,,,,20231201,,,,active,,,,,,https://www.allabolag.se/165594593773
+SE,165594596776,,62.10,,47.91,,49,Övrigt enskilt företag,STACKVÄGEN 18,19134,SOLLENTUNA,,SE,,,,,,20231201,,,,active,,,,,,https://www.allabolag.se/165594596776
+SE,165594664087,,01.62,,47.27;47.76;47.55;47.91,,49,Övrigt enskilt företag,SNICKARHULT 1,61199,TYSTBERGA,,SE,,,,,,20240105,,,,active,,,,,,https://www.allabolag.se/165594664087
+SE,165594684911,,47.91,,64.21;62.10;64.99,,49,Övrigt enskilt företag,PRÄSTKRAGEVÄGEN 22,57537,EKSJÖ,,SE,,,,,,20240119,,,,active,,,,,,https://www.allabolag.se/165594684911
+SE,165594704487,,52.32,,47.91;62.10,,49,Övrigt enskilt företag,KÖPMANGATAN 20,86131,TIMRÅ,,SE,,,,,,20240202,,,,active,,,,,,https://www.allabolag.se/165594704487
+SE,165594705302,,71.12,,47.91,,49,Övrigt enskilt företag,VALLVÄGEN 22,77141,LUDVIKA,,SE,,,,,,20240202,,,,active,,,,,,https://www.allabolag.se/165594705302
+SE,165594754045,,47.11,,47.61;47.92;47.12;47.91,,49,Övrigt enskilt företag,SKOGSSLINGAN 6,18230,DANDERYD,,SE,,,,,,20240315,,,,active,,,,,,https://www.allabolag.se/165594754045
+SE,165594776311,,96.22,,47.71;47.91;85.59;96.99,,49,Övrigt enskilt företag,STORAGATAN 42,72212,VÄSTERÅS,,SE,,,,,,20240328,,,,active,,,,,,https://www.allabolag.se/165594776311
+SE,165594778317,,47.91,,32.99;58.11,,49,Övrigt enskilt företag,KRUKMAKARGATAN 50,11726,STOCKHOLM,,SE,,,,,,20240328,,,,active,,,,,,https://www.allabolag.se/165594778317
+SE,165594778721,,56.11,,55.20;47.12;10.39;47.91,,49,Övrigt enskilt företag,KLAGSTORPSVÄGEN 1,29594,NÄSUM,,SE,,,,,,20240328,,,,active,,,,,,https://www.allabolag.se/165594778721
+SE,165594780552,,70.20,,73.11;47.91;85.59,,49,Övrigt enskilt företag,HORNARYDSVÄGEN 45,33153,VÄRNAMO,,SE,,,,,,20240405,,,,active,,,,,,https://www.allabolag.se/165594780552
+SE,165594787623,,47.91,,62.10,,49,Övrigt enskilt företag,ALSÄTRAVÄGEN 186,12730,SKÄRHOLMEN,,SE,,,,,,20240412,,,,active,,,,,,https://www.allabolag.se/165594787623
+SE,165594788811,,47.91,,53.20,,49,Övrigt enskilt företag,VEDA 209,87197,UTANSJÖ,,SE,,,,,,20240412,,,,active,,,,,,https://www.allabolag.se/165594788811
+SE,165594791013,,47.91,,56.11;47.12,,49,Övrigt enskilt företag,BORÅSVÄGEN 241,51170,RYDAL,,SE,,,,,,20240412,,,,active,,,,,,https://www.allabolag.se/165594791013
+SE,165594792623,,47.91,,,,49,Övrigt enskilt företag,OXELVÄGEN 34,13831,ÄLTA,,SE,,,,,,20240412,,,,9,status_code=9,,,,,https://www.allabolag.se/165594792623
+SE,165594816950,,47.91,,73.12,,49,Övrigt enskilt företag,LEFSTADVÄGEN 35,44270,KÄRNA,,SE,,,,,,20240503,,,,active,,,,,,https://www.allabolag.se/165594816950
+SE,165594849852,,47.79,,47.91;47.79,,49,Övrigt enskilt företag,HÖGEN 835,46296,FRÄNDEFORS,,SE,,,,,,20240531,,,,active,,,,,,https://www.allabolag.se/165594849852
+SE,165594877580,,47.91,,93.29,,49,Övrigt enskilt företag,PETREJUSVÄGEN 2,12138,JOHANNESHOV,,SE,,,,,,20240628,,,,active,,,,,,https://www.allabolag.se/165594877580
+SE,165594890922,,60.31,,47.12;58.19;94.99;47.91,,49,Övrigt enskilt företag,IDUNGATAN 1 A LGH 1501,11345,STOCKHOLM,,SE,,,,,,20240705,,,,active,,,,,,https://www.allabolag.se/165594890922
+SE,165594897182,,85.59,,58.11;47.91;85.51,,49,Övrigt enskilt företag,TAVASTGATAN 43,11824,STOCKHOLM,,SE,,,,,,20240712,,,,active,,,,,,https://www.allabolag.se/165594897182
+SE,165594897968,,47.91,,18.12;52.26,,49,Övrigt enskilt företag,LORENSBORGSGATAN 4 A,21761,MALMÖ,,SE,,,,,,20240712,,,,active,,,,,,https://www.allabolag.se/165594897968
+SE,165594973777,,70.20,,47.91,,49,Övrigt enskilt företag,GRÅSTENSVÄGEN 26,44260,KODE,,SE,,,,,,20240920,,,,active,,,,,,https://www.allabolag.se/165594973777
+SE,165594976796,,10.39,,11.02;47.71;47.91,,49,Övrigt enskilt företag,ÅNN VILLAVÄGEN 2,83773,DUVED,,SE,,,,,,20240927,,,,active,,,,,,https://www.allabolag.se/165594976796
+SE,165594996661,,78.20,,47.91,,49,Övrigt enskilt företag,FRIDARPSVÄGEN 11,28950,HANASKOG,,SE,,,,,,20241011,,,,active,,,,,,https://www.allabolag.se/165594996661
+SE,165595020883,,85.59,,47.91;41.00;73.11;85.59,,49,Övrigt enskilt företag,TROLLESUNDSVÄGEN 151,12457,BANDHAGEN,,SE,,,,,,20241101,,,,active,,,,,,https://www.allabolag.se/165595020883
+SE,165595022269,,47.91,,,,49,Övrigt enskilt företag,VITA LAMMETS VÄG 44,39359,KALMAR,,SE,,,,,,20241101,,,,active,,,,,,https://www.allabolag.se/165595022269
+SE,165595033647,,47.91,,10.89,,49,Övrigt enskilt företag,NORRBYVRETSVÄGEN 30 A,14763,UTTRAN,,SE,,,,,,20241108,,,,active,,,,,,https://www.allabolag.se/165595033647
+SE,165595034306,,73.11,,47.91,,49,Övrigt enskilt företag,LÖTGATAN 11,61433,SÖDERKÖPING,,SE,,,,,,20241108,,,,active,,,,,,https://www.allabolag.se/165595034306
+SE,165595052266,,47.91,,,,49,Övrigt enskilt företag,STRANDHEMSVÄGEN 3 A,65671,SKATTKÄRR,,SE,,,,,,20241115,,,,active,,,,,,https://www.allabolag.se/165595052266
+SE,165595064485,,47.92,,47.91,,49,Övrigt enskilt företag,VIKHÖGSVÄGEN 55,24631,LÖDDEKÖPINGE,,SE,,,,,,20241122,,,,active,,,,,,https://www.allabolag.se/165595064485
+SE,165595075234,,47.91,,,,49,Övrigt enskilt företag,ULRIKSBERGSPROMENADEN 22,35236,VÄXJÖ,,SE,,,,,,20241206,,,,active,,,,,,https://www.allabolag.se/165595075234
+SE,165595085092,,47.91,,,,49,Övrigt enskilt företag,KUNGSHOLMS STRAND 183,11248,STOCKHOLM,,SE,,,,,,20241206,,,,active,,,,,,https://www.allabolag.se/165595085092
+SE,165595120824,,47.91,,74.20;90.12,,49,Övrigt enskilt företag,PÅSGATAN 6,55330,JÖNKÖPING,,SE,,,,,,20241220,,,,active,,,,,,https://www.allabolag.se/165595120824
+SE,165595159574,,47.91,,,,49,Övrigt enskilt företag,ROBERT ALMSTRÖMSGATAN 10,11336,STOCKHOLM,,SE,,,,,,20250117,,,,active,,,,,,https://www.allabolag.se/165595159574
+SE,165595165357,,47.91,,62.10;70.20,,49,Övrigt enskilt företag,GAMLA VÄGEN 32,46260,VÄNERSBORG,,SE,,,,,,20250124,,,,active,,,,,,https://www.allabolag.se/165595165357
+SE,165595166934,,56.11,,47.91,,49,Övrigt enskilt företag,KÖPMANGATAN 14 H,28431,PERSTORP,,SE,,,,,,20250124,,,,active,,,,,,https://www.allabolag.se/165595166934
+SE,165595172783,,46.38,,49.39;47.91,,49,Övrigt enskilt företag,HÄGERNÄSVÄGEN 25,18360,TÄBY,,SE,,,,,,20250131,,,,active,,,,,,https://www.allabolag.se/165595172783
+SE,165595190793,,47.91,,,,49,Övrigt enskilt företag,VIRRESTADSVÄGEN 60,27293,TOMMARP,,SE,,,,,,20250215,,,,active,,,,,,https://www.allabolag.se/165595190793
+SE,165595202770,,42.99,,47.91,,49,Övrigt enskilt företag,BERGSGATAN 48 B LGH 1101,85237,SUNDSVALL,,SE,,,,,,20250221,,,,active,,,,,,https://www.allabolag.se/165595202770
+SE,165595206201,,47.91,,70.10,,49,Övrigt enskilt företag,KIVRA: 559520-6201,10631,STOCKHOLM,,SE,,,,,,20250221,,,,active,,,,,,https://www.allabolag.se/165595206201
+SE,165595230227,,63.92,,58.11;58.13;62.90;47.91,,49,Övrigt enskilt företag,RIBBY ALLÉ 116 C,13742,VÄSTERHANINGE,,SE,,,,,,20250314,,,,active,,,,,,https://www.allabolag.se/165595230227
+SE,165595241174,,47.91,,,,49,Övrigt enskilt företag,GLADIOLUSGATAN 5 A,43161,MÖLNDAL,,SE,,,,,,20250321,,,,active,,,,,,https://www.allabolag.se/165595241174
+SE,165595280974,,47.79,,47.91,,49,Övrigt enskilt företag,STRANDVÄGEN 25,28772,TRARYD,,SE,,,,,,20250417,,,,active,,,,,,https://www.allabolag.se/165595280974
+SE,165595294561,,47.91,,,,49,Övrigt enskilt företag,LILLA VARVSGATAN 14  /TURNINGTORSO,21115,MALMÖ,,SE,,,,,,20250508,,,,active,,,,,,https://www.allabolag.se/165595294561
+SE,165595315697,,47.92,,47.91,,49,Övrigt enskilt företag,LILJERUM 1,61493,SÖDERKÖPING,,SE,,,,,,20250523,,,,active,,,,,,https://www.allabolag.se/165595315697
+SE,165595331298,,90.20,,47.91;47.12;59.20,,49,Övrigt enskilt företag,PETTERSBERGSVÄGEN 27,12940,HÄGERSTEN,,SE,,,,,,20250605,,,,active,,,,,,https://www.allabolag.se/165595331298
+SE,165595336479,,47.91,,47.79,,49,Övrigt enskilt företag,ÅKERVÄGEN 19,18142,LIDINGÖ,,SE,,,,,,20250605,,,,active,,,,,,https://www.allabolag.se/165595336479
+SE,165595336990,,47.92,,47.12;47.91,,49,Övrigt enskilt företag,CLAESGATAN 8,21426,MALMÖ,,SE,,,,,,20250605,,,,active,,,,,,https://www.allabolag.se/165595336990
+SE,165595340901,,73.11,,46.49;49.41;73.12;47.91,,49,Övrigt enskilt företag,RINGÖGATAN 5,41707,GÖTEBORG,,SE,,,,,,20250613,,,,active,,,,,,https://www.allabolag.se/165595340901
+SE,165595345496,,49.41,,38.11;47.91;49.42;81.21,,49,Övrigt enskilt företag,KASKÖGATAN 34,16431,KISTA,,SE,,,,,,20250613,,,,active,,,,,,https://www.allabolag.se/165595345496
+SE,165595347450,,62.10,,47.11;47.12;47.91,,49,Övrigt enskilt företag,GÖTGATAN 20 C LGH 1303,75222,UPPSALA,,SE,,,,,,20250619,,,,active,,,,,,https://www.allabolag.se/165595347450
+SE,165595357962,,47.91,,58.19;32.99;73.11,,49,Övrigt enskilt företag,RISLYCKE 119,36543,KOSTA,,SE,,,,,,20250627,,,,active,,,,,,https://www.allabolag.se/165595357962
+SE,165595369694,,47.91,,,,49,Övrigt enskilt företag,ÖJERSJÖVÄGEN 36 B,43350,ÖJERSJÖ,,SE,,,,,,20250704,,,,active,,,,,,https://www.allabolag.se/165595369694
+SE,165595373050,,47.91,,73.12,,49,Övrigt enskilt företag,KOMMUNIKATIONSVÄGEN 5,22363,LUND,,SE,,,,,,20250704,,,,active,,,,,,https://www.allabolag.se/165595373050
+SE,165595373068,,47.91,,62.10,,49,Övrigt enskilt företag,KLUBBACKEN 59,12939,HÄGERSTEN,,SE,,,,,,20250704,,,,active,,,,,,https://www.allabolag.se/165595373068
+SE,165595393637,,47.91,,,,49,Övrigt enskilt företag,BJÖRKUDDSVÄGEN 24 A,17834,EKERÖ,,SE,,,,,,20250801,,,,active,,,,,,https://www.allabolag.se/165595393637
+SE,165595420265,,47.91,,47.27;73.11,,49,Övrigt enskilt företag,ORGELGATAN 8,75419,UPPSALA,,SE,,,,,,20250829,,,,active,,,,,,https://www.allabolag.se/165595420265
+SE,165595444604,,90.12,,47.91,,49,Övrigt enskilt företag,GARVAREGATAN 9 B,65237,KARLSTAD,,SE,,,,,,20250919,,,,active,,,,,,https://www.allabolag.se/165595444604
+SE,165595480921,,47.91,,63.91,,49,Övrigt enskilt företag,HANSVÄGEN 10,44638,ÄLVÄNGEN,,SE,,,,,,20251010,,,,active,,,,,,https://www.allabolag.se/165595480921
+SE,165595488585,,47.91,,,,49,Övrigt enskilt företag,LEDUNGSPLAN 8,16853,BROMMA,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/165595488585
+SE,165595488627,,58.11,,47.91,,49,Övrigt enskilt företag,HOLMGÅRDSVÄGEN 4,18774,TÄBY,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/165595488627
+SE,165595492280,,47.91,,,,49,Övrigt enskilt företag,TRASTVÄGEN 3,74635,BÅLSTA,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/165595492280
+SE,165595492975,,47.71,,47.91;74.11,,49,Övrigt enskilt företag,KAPTENSVÄGEN 13 A,13246,SALTSJÖ-BOO,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/165595492975
+SE,165595496141,,47.91,,17.24;46.83,,49,Övrigt enskilt företag,KAPELLGATAN 2,55317,JÖNKÖPING,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/165595496141
+SE,165595499913,,47.78,,47.91,,49,Övrigt enskilt företag,VALHALLAVÄGEN 112,11441,STOCKHOLM,,SE,,,,,,20251024,,,,active,,,,,,https://www.allabolag.se/165595499913
+SE,165595506055,,47.12,,47.64;47.78;73.11;47.91,,49,Övrigt enskilt företag,GÄRDESGATAN 23,59875,MARIANNELUND,,SE,,,,,,20251024,,,,active,,,,,,https://www.allabolag.se/165595506055
+SE,165595508754,,47.91,,63.91;73.11,,49,Övrigt enskilt företag,NILSSONSBERG 20,41143,GÖTEBORG,,SE,,,,,,20251024,,,,active,,,,,,https://www.allabolag.se/165595508754
+SE,165595512046,,47.12,,47.91;47.71;63.91,,49,Övrigt enskilt företag,KASBYTOMTEN 75,74193,KNIVSTA,,SE,,,,,,20251031,,,,active,,,,,,https://www.allabolag.se/165595512046
+SE,165595517730,,62.90,,82.99;47.91,,49,Övrigt enskilt företag,ELEKTROGATAN 10,17154,SOLNA,,SE,,,,,,20251031,,,,active,,,,,,https://www.allabolag.se/165595517730
+SE,165595518860,,93.13,,47.27;85.51;47.91,,49,Övrigt enskilt företag,LÖTVÄGEN 20 A,18494,ÅKERSBERGA,,SE,,,,,,20251107,,,,active,,,,,,https://www.allabolag.se/165595518860
+SE,165595520015,,10.39,,47.91,,49,Övrigt enskilt företag,BOGEGATAN 67,62142,VISBY,,SE,,,,,,20251107,,,,active,,,,,,https://www.allabolag.se/165595520015
+SE,165595538348,,47.91,,73.11;85.51,,49,Övrigt enskilt företag,EKGATAN 9,54435,HJO,,SE,,,,,,20251114,,,,active,,,,,,https://www.allabolag.se/165595538348
+SE,165595546911,,47.91,,,,49,Övrigt enskilt företag,JUNGMANSGATAN 57,62151,VISBY,,SE,,,,,,20251121,,,,active,,,,,,https://www.allabolag.se/165595546911
+SE,165595563155,,47.91,,,,49,Övrigt enskilt företag,HJALMAR BRANTINGSGATAN 54,75434,UPPSALA,,SE,,,,,,20251121,,,,active,,,,,,https://www.allabolag.se/165595563155
+SE,165595563692,,47.81,,66.19;70.20;47.91,,49,Övrigt enskilt företag,LUNGLAVSVÄGEN 14,14264,TRÅNGSUND,,SE,,,,,,20251121,,,,active,,,,,,https://www.allabolag.se/165595563692
+SE,165595564492,,47.91,,47.69,,49,Övrigt enskilt företag,BJÖRKEBACKA 114,44293,KAREBY,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/165595564492
+SE,165595564740,,70.20,,73.30;47.91;74.99;82.99,,49,Övrigt enskilt företag,FLORAVÄGEN 16,29143,KRISTIANSTAD,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/165595564740
+SE,165595569699,,47.91,,,,49,Övrigt enskilt företag,KÖPMANGATAN 6,57230,OSKARSHAMN,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/165595569699
+SE,165595575498,,47.91,,62.10;70.20,,49,Övrigt enskilt företag,EKEREDSVÄGEN 9,44350,LERUM,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/165595575498
+SE,165595583815,,90.20,,90.13;90.11;70.20;47.91,,49,Övrigt enskilt företag,ALBANOVÄGEN 4  LGH 0718,11419,STOCKHOLM,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595583815
+SE,165595583831,,47.91,,14.10;46.42,,49,Övrigt enskilt företag,TULEVÄGEN 9,18263,DJURSHOLM,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595583831
+SE,165595584219,,47.91,,,,49,Övrigt enskilt företag,SKOGSBACKEN 14,16354,SPÅNGA,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595584219
+SE,165595584847,,47.91,,74.11,,49,Övrigt enskilt företag,KRISTALLVÄGEN 62,12678,HÄGERSTEN,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595584847
+SE,165595587741,,47.91,,,,49,Övrigt enskilt företag,RYCKEPUNGSVÄGEN 9,79177,FALUN,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595587741
+SE,165595588509,,47.91,,,,49,Övrigt enskilt företag,ÅSTEBOVÄGEN 2,43349,PARTILLE,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595588509
+SE,165595591792,,47.91,,,,49,Övrigt enskilt företag,LÅNGARÖDSVÄGEN 52 B LGH 1101,26334,HÖGANÄS,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/165595591792
+SE,165595593665,,47.91,,,,49,Övrigt enskilt företag,KUNGSBRO STRAND 29,11226,STOCKHOLM,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595593665
+SE,165595593780,,62.20,,47.91,,49,Övrigt enskilt företag,EKEBY SKOGSVÄG 6 A,18255,DJURSHOLM,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595593780
+SE,165595599035,,62.20,,47.91,,49,Övrigt enskilt företag,VALLMOVÄGEN 2,26575,HYLLINGE,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595599035
+SE,165595599126,,46.49,,47.91,,49,Övrigt enskilt företag,BLIDVÄDERSGATAN 50,41830,GÖTEBORG,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595599126
+SE,165595601336,,73.11,,82.30;93.19;47.91,,49,Övrigt enskilt företag,SANNÅ DALAVÄGEN 20,42944,SÄRÖ,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595601336
+SE,165595605238,,47.91,,,,49,Övrigt enskilt företag,MEJERIVÄGEN 35 K 1210,61156,NYKÖPING,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595605238
+SE,165595606681,,47.91,,,,49,Övrigt enskilt företag,SKARPHAGSGATAN 50,60380,NORRKÖPING,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595606681
+SE,165595608810,,47.91,,,,49,Övrigt enskilt företag,DUVBERGSVÄGEN 44,14344,VÅRBY,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595608810
+SE,165595609529,,58.29,,85.51;47.91;85.59,,49,Övrigt enskilt företag,LUNDAGATAN 27,11727,STOCKHOLM,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595609529
+SE,165595610451,,47.91,,,,49,Övrigt enskilt företag,KÖPMANSGATAN 23,26933,BÅSTAD,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595610451
+SE,165595611764,,70.20,,73.11;64.99;18.13;47.91,,49,Övrigt enskilt företag,SANKT ERIKSGATAN 64,11320,STOCKHOLM,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595611764
+SE,165595612499,,82.99,,47.91,,49,Övrigt enskilt företag,KLARABÄCKSGATAN 9 B,31234,LAHOLM,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595612499
+SE,165595612739,,93.19,,47.91;85.51,,49,Övrigt enskilt företag,SKARVSTIGEN 5 B,13553,TYRESÖ,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595612739
+SE,165595616615,,46.19,,47.91;74.99,,49,Övrigt enskilt företag,FÄRGSTIGEN 5,14131,HUDDINGE,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/165595616615
+SE,165595632570,,70.20,,90.39;47.91;85.59,,49,Övrigt enskilt företag,SILOPLATSEN 6,13131,NACKA,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/165595632570
+SE,165595633164,,47.91,,,,49,Övrigt enskilt företag,ÅBYVÄGEN 4 C,43162,MÖLNDAL,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/165595633164
+SE,165595634147,,78.20,,70.20;77.34;47.91;64.99,,49,Övrigt enskilt företag,SYSSLOMANSGATAN 11,11241,STOCKHOLM,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/165595634147
+SE,165595634808,,95.31,,95.31;47.91,,49,Övrigt enskilt företag,MÄSTAREGATAN 18,26635,MUNKA-LJUNGBY,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/165595634808
+SE,165595637454,,47.91,,,,49,Övrigt enskilt företag,CLARKIAVÄGEN 17,21834,BUNKEFLOSTRAND,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/165595637454
+SE,165595641860,,47.91,,,,49,Övrigt enskilt företag,EGNAHEMSGATAN 3  LGH 1101,52144,FALKÖPING,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/165595641860
+SE,165595648097,,47.91,,,,49,Övrigt enskilt företag,INGEBORG HAMMARSKJÖLDS GATA 56,41526,GÖTEBORG,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/165595648097
+SE,165595653766,,47.91,,,,49,Övrigt enskilt företag,KLOSTERVÄGEN 1 B,13246,SALTSJÖ-BOO,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/165595653766
+SE,165595656983,,81.10,,81.30;47.91,,49,Övrigt enskilt företag,BANGÅRDSGATAN 2 A,76131,NORRTÄLJE,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/165595656983
+SE,165595662767,,47.91,,,,49,Övrigt enskilt företag,ULVESKOGSGATAN 108,44243,KUNGÄLV,,SE,,,,,,20260109,,,,active,,,,,,https://www.allabolag.se/165595662767
+SE,165595666222,,59.20,,47.91,,49,Övrigt enskilt företag,MEDEVIGATAN 14,11361,STOCKHOLM,,SE,,,,,,20260109,,,,active,,,,,,https://www.allabolag.se/165595666222
+SE,165595669416,,47.91,,,,49,Övrigt enskilt företag,MANDOLINGATAN 19,42145,VÄSTRA FRÖLUNDA,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595669416
+SE,165595670778,,47.91,,47.81,,49,Övrigt enskilt företag,OLOFSVÄGEN 6,66334,SKOGHALL,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595670778
+SE,165595672378,,47.76,,47.91,,49,Övrigt enskilt företag,ÖRNBOGATAN 14,16766,BROMMA,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595672378
+SE,165595673335,,47.91,,46.49,,49,Övrigt enskilt företag,DÖSEVÄGEN 53,47172,HJÄLTEBY,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595673335
+SE,165595674895,,93.29,,82.30;47.91,,49,Övrigt enskilt företag,LÅNGBRODALSVÄGEN 145,12557,ÄLVSJÖ,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595674895
+SE,165595676825,,47.91,,74.99,,49,Övrigt enskilt företag,SÅGVÄGEN 11,90531,HÖRNEFORS,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/165595676825
+SE,165595679563,,47.77,,47.91,,49,Övrigt enskilt företag,VAKTRUNDAN 14,14637,TULLINGE,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595679563
+SE,165595681528,,47.91,,,,49,Övrigt enskilt företag,BENGT BAGARES GRÄND 2 C,12866,SKÖNDAL,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595681528
+SE,165595683656,,47.91,,,,49,Övrigt enskilt företag,SLÅTTERÄNGSVÄGEN 6,18462,ÅKERSBERGA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595683656
+SE,165595685198,,47.91,,,,49,Övrigt enskilt företag,ANDERSLÖVSVÄGEN 1,23132,TRELLEBORG,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595685198
+SE,165595687970,,47.91,,,,49,Övrigt enskilt företag,DIAVOXVÄGEN 18 A,12629,HÄGERSTEN,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595687970
+SE,165595688291,,46.50,,46.49;47.91;74.12,,49,Övrigt enskilt företag,BANGATAN 8 A,41463,GÖTEBORG,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595688291
+SE,165595688408,,42.12,,95.31;95.31;47.91,,49,Övrigt enskilt företag,SÅGVERKSVÄGEN 7,28261,BJÄRNUM,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595688408
+SE,165595689018,,47.91,,,,49,Övrigt enskilt företag,KOHAGSVÄGEN 11,75653,UPPSALA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595689018
+SE,165595689083,,47.91,,58.13;32.12;74.11;20.41,,49,Övrigt enskilt företag,BYVÄGEN 4,81593,TIERP,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/165595689083
+SE,165595691469,,47.91,,46.64,,49,Övrigt enskilt företag,HUSKVARNAVÄGEN 82,55466,JÖNKÖPING,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/165595691469
+SE,165595691980,,73.11,,96.99;47.91,,49,Övrigt enskilt företag,VÄRDSHUSGATAN 6 A,57230,OSKARSHAMN,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/165595691980
+SE,165595699504,,56.12,,47.91;10.52;56.11,,49,Övrigt enskilt företag,ÅRSTIDSVÄGEN 9,17975,SKÅ,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/165595699504
+SE,165595703967,,74.12,,47.78;47.91,,49,Övrigt enskilt företag,KIVIKSGATAN 6 C LGH 2101,21440,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165595703967
+SE,165595706077,,62.10,,90.12;47.91;62.20;90.13,,49,Övrigt enskilt företag,ÄLVGATAN 4 A,97239,LULEÅ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165595706077
+SE,165595709360,,47.91,,62.10,,49,Övrigt enskilt företag,HELSINGÖRSGATAN 50  LGH 140,16444,KISTA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165595709360
+SE,165595709410,,47.91,,47.63;46.42;47.78,,49,Övrigt enskilt företag,BYVÄGEN 14,16345,SPÅNGA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/165595709410
+SE,165595712893,,47.91,,,,49,Övrigt enskilt företag,BLENDAS GATA 23,42238,HISINGS BACKA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/165595712893
+SE,165595721399,,47.91,,,,49,Övrigt enskilt företag,ÖVRE KVARNGATAN 60,50453,BORÅS,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/165595721399
+SE,165595721696,,70.20,,73.30;47.91;59.11;73.11,,49,Övrigt enskilt företag,DAVIDSHALLSGATAN 22,21145,MALMÖ,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/165595721696
+SE,165595723635,,47.91,,,,49,Övrigt enskilt företag,ELLEN KEYS GATA 24  LGH 1304,12952,HÄGERSTEN,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/165595723635
+SE,165595724435,,47.91,,47.81;82.99,,49,Övrigt enskilt företag,RUDKÄLLAVÄGEN 5  BB,15536,NYKVARN,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/165595724435
+SE,165595728550,,46.45,,47.91,,49,Övrigt enskilt företag,BOX 1020,16212,VÄLLINGBY,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/165595728550
+SE,165595731547,,47.91,,,,49,Övrigt enskilt företag,SÖDERMALMSTORG 4,11820,STOCKHOLM,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/165595731547
+SE,165595732412,,47.91,,,,49,Övrigt enskilt företag,VÄLTUDDSVÄGEN 13,13337,SALTSJÖBADEN,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/165595732412
+SE,165595732628,,47.91,,,,49,Övrigt enskilt företag,KUNGSHOLMSGATAN 22,11227,STOCKHOLM,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/165595732628
+SE,165595743245,,85.59,,59.11;47.91;73.11;85.59,,49,Övrigt enskilt företag,STUDIEVÄGEN 10,57453,HOLSBYBRUNN,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/165595743245
+SE,165595746735,,86.94,,47.91,,49,Övrigt enskilt företag,BROBYSTIGEN 4,61195,NYKÖPING,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/165595746735
+SE,165595747626,,47.91,,,,49,Övrigt enskilt företag,LÖKHOLMSVÄGEN 27,45291,STRÖMSTAD,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/165595747626
+SE,165595750489,,47.91,,,,49,Övrigt enskilt företag,BÄVERDAMMSGRÄND 88,12463,BANDHAGEN,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/165595750489
+SE,165595752642,,47.91,,,,49,Övrigt enskilt företag,VOLONTÄRSGATAN 8 D,25455,HELSINGBORG,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/165595752642
+SE,165595761528,,47.91,,,,49,Övrigt enskilt företag,STATIONSGATAN 4,30575,GETINGE,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/165595761528
+SE,165595770487,,47.91,,,,49,Övrigt enskilt företag,BAGARBYVÄGEN 24,19134,SOLLENTUNA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/165595770487
+SE,165595776211,,47.91,,,,49,Övrigt enskilt företag,ULRICEHAMNSVÄGEN 59,50455,BORÅS,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/165595776211
+SE,165595776476,,23.41,,47.78;85.52;47.91;77.39,,49,Övrigt enskilt företag,REKTORSGATAN 10 A LGH 1302,25436,HELSINGBORG,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/165595776476
+SE,165595776625,,47.91,,,,49,Övrigt enskilt företag,BOX 10,69221,KUMLA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/165595776625
+SE,165595778456,,47.91,,,,49,Övrigt enskilt företag,VIDABLICKSVÄGEN 5 A,13554,TYRESÖ,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165595778456
+SE,165595782169,,47.91,,60.20,,49,Övrigt enskilt företag,KABELGATAN 1,43437,KUNGSBACKA,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/165595782169
+SE,165595799866,,47.91,,,,49,Övrigt enskilt företag,SKOGSVÄGEN 30,73436,HALLSTAHAMMAR,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/165595799866
+SE,167696396501,,90.20,,47.91;59.20,,51,Ekonomisk förening,TIMMERVÄGEN 24,60597,NORRKÖPING,,SE,,,,,,20210305,,,,active,,,,,,https://www.allabolag.se/167696396501
+SE,167696434641,,82.30,,47.91;56.21,,51,Ekonomisk förening,PLOGSTIGEN 6,61146,NYKÖPING,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/167696434641
+SE,168024597760,,47.91,,,,61,Ideell förening,Okänd adress,00000,OKÄND,,SE,,,,,,20110505,,,,9,status_code=9,,,,,https://www.allabolag.se/168024597760
+SE,168024800255,,47.91,,94.99,,72,Kommunal enhet,ÖSTERMALMSGATAN 4  3TR LGH 1302,11424,STOCKHOLM,,SE,,,,,,20170126,,,,active,,,,,,https://www.allabolag.se/168024800255
+SE,169164412943,,47.91,,,,31,Handelsbolag,BOX 10033,43421,KUNGSBACKA,,SE,,,,,,19800101,,,,active,,,,,,https://www.allabolag.se/169164412943
+SE,169164500895,,47.91,,,,31,Handelsbolag,NORDALSGATAN 4,46431,MELLERUD,,SE,,,,,,19780101,,,,active,,,,,,https://www.allabolag.se/169164500895
+SE,169164755234,,47.91,,,,31,Handelsbolag,DUNGATAN 21,93231,SKELLEFTEHAMN,,SE,,,,,,19770101,,,,active,,,,,,https://www.allabolag.se/169164755234
+SE,169165763682,,47.91,,,,31,Handelsbolag,TOMTEVIKSVÄGEN 18,69675,ÅMMEBERG,,SE,,,,,,19870319,,,,active,,,,,,https://www.allabolag.se/169165763682
+SE,169165860579,,93.29,,47.12;47.91,,31,Handelsbolag,RÅDMANSGATAN 2,82660,SÖDERHAMN,,SE,,,,,,19890423,,,,active,,,,,,https://www.allabolag.se/169165860579
+SE,169166442948,,47.91,,,,31,Handelsbolag,Björnidegränd 73,16246,VÄLLINGBY,,SE,,,,,,19960722,,,,9,status_code=9,,,,,https://www.allabolag.se/169166442948
+SE,169169610590,,47.55,,47.91,,31,Handelsbolag,VILLAGATAN 20,89162,ÖRNSKÖLDSVIK,,SE,,,,,,19910226,,,,active,,,,,,https://www.allabolag.se/169169610590
+SE,169696186817,,47.91,,,,31,Handelsbolag,LILLA DICKA,77497,FORS,,SE,,,,,,19951001,,,,active,,,,,,https://www.allabolag.se/169696186817
+SE,169697661800,,47.91,,47.92,,31,Handelsbolag,RÖA 2,47195,SKÄRHAMN,,SE,,,,,,20130516,,,,active,,,,,,https://www.allabolag.se/169697661800
+SE,169697874338,,46.90,,47.91,,31,Handelsbolag,BANVÄGEN 24 B,71131,LINDESBERG,,SE,,,,,,20180607,,,,active,,,,,,https://www.allabolag.se/169697874338
+SE,169697985514,,73.11,,47.91,,31,Handelsbolag,AMANDAS GÅRD 11,41483,GÖTEBORG,,SE,,,,,,20221209,,,,active,,,,,,https://www.allabolag.se/169697985514
+SE,169698004752,,47.91,,,,31,Handelsbolag,STOCKENBERGSGATAN 11,30236,HALMSTAD,,SE,,,,,,20231208,,,,active,,,,,,https://www.allabolag.se/169698004752
+SE,169698012110,,47.91,,,,31,Handelsbolag,LOVE ALMQVISTS VÄG 16,19144,SOLLENTUNA,,SE,,,,,,20240510,,,,active,,,,,,https://www.allabolag.se/169698012110
+SE,169698014736,,81.23,,81.30;95.31;47.91;95.31,,31,Handelsbolag,WADSTRÖMSGATAN 9 B,60350,NORRKÖPING,,SE,,,,,,20240705,,,,active,,,,,,https://www.allabolag.se/169698014736
+SE,169698017564,,47.91,,,,31,Handelsbolag,TIDSTRANDSVÄGEN 8,79022,SÅGMYRA,,SE,,,,,,20240913,,,,active,,,,,,https://www.allabolag.se/169698017564
+SE,169698025187,,47.91,,56.21;70.20,,31,Handelsbolag,NORRA TENNISGRÄND 45,21625,MALMÖ,,SE,,,,,,20250307,,,,active,,,,,,https://www.allabolag.se/169698025187
+SE,169698029676,,47.91,,,,31,Handelsbolag,RIDHUSGATAN 6,30233,HALMSTAD,,SE,,,,,,20250619,,,,active,,,,,,https://www.allabolag.se/169698029676
+SE,169698034015,,47.91,,,,31,Handelsbolag,SÅDRA ÅRHULT 1119,28591,MARKARYD,,SE,,,,,,20250926,,,,active,,,,,,https://www.allabolag.se/169698034015
+SE,169698038974,,47.91,,,,31,Handelsbolag,ELIN WÄGNERS GATA 13,12951,HÄGERSTEN,,SE,,,,,,20251205,,,,active,,,,,,https://www.allabolag.se/169698038974
+SE,169698039303,,47.91,,,,31,Handelsbolag,ASTRAKANGATAN 18,23538,VELLINGE,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/169698039303
+SE,169698039329,,47.77,,47.91,,31,Handelsbolag,SNICKARVÄGEN 37,63223,ESKILSTUNA,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/169698039329
+SE,169698039469,,47.79,,47.91,,31,Handelsbolag,PERSGRÄND 2 G,56332,GRÄNNA,,SE,,,,,,20251212,,,,active,,,,,,https://www.allabolag.se/169698039469
+SE,169698039683,,47.91,,,,31,Handelsbolag,TINGBERGSVÄGEN 2 C IGH 1203,43432,KUNGSBACKA,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/169698039683
+SE,169698039725,,47.91,,,,31,Handelsbolag,STUBBSVAMPGATAN 10,38632,FÄRJESTADEN,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/169698039725
+SE,169698040053,,47.91,,,,31,Handelsbolag,SEDELVÄGEN 46 A,12932,HÄGERSTEN,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/169698040053
+SE,169698041606,,47.91,,,,31,Handelsbolag,KVARTSGATAN 8,44156,ALINGSÅS,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/169698041606
+SE,169698041721,,47.91,,,,31,Handelsbolag,BETSELVÄGEN 21,17664,JÄRFÄLLA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/169698041721
+SE,169698043818,,47.91,,27.40,,31,Handelsbolag,KAPELLVÄGEN 22,57539,EKSJÖ,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/169698043818
+SE,194004189561,,47.91,,,,10,Aktiebolag,LILLA GATAN 15,64431,TORSHÄLLA,,SE,,,,,,19880129,,,,active,,,,,,https://www.allabolag.se/194004189561
+SE,194104242914,,47.91,,74.99,,10,Aktiebolag,SKOGSTORP BJÖRKHAGA 1,35598,INGELSTAD,,SE,,,,,,19940723,,,,active,,,,,,https://www.allabolag.se/194104242914
+SE,194204067112,ALKGÅRDS AUKTIONSKAMMARE,47.91,,,,10,Aktiebolag,RAGNHILDSBORGSVÄGEN 60,15250,SÖDERTÄLJE,,SE,,,,,,19830917,,,,active,,,,,,https://www.allabolag.se/194204067112
+SE,194409152115,,47.91,,,,10,Aktiebolag,GRÖNEDEGATAN 61,59037,KISA,,SE,,,,,,20050317,,,,active,,,,,,https://www.allabolag.se/194409152115
+SE,194506294695,Firma RK Svenåke Andersson,47.91,,69.20,,10,Aktiebolag,FRIGGAGATAN 27  LGH 1402,41664,GÖTEBORG,,SE,,,,,,20181004,,,,active,,,,,,https://www.allabolag.se/194506294695
+SE,194611098213,JK Auktioner i Härjedalen,47.91,,47.92,,10,Aktiebolag,OPE 227,83192,ÖSTERSUND,,SE,,,,,,20110113,,,,active,,,,,,https://www.allabolag.se/194611098213
+SE,194703242927,BROGÅRDS FÖRVALTNING & REDOVISNING,69.20,,47.91,,10,Aktiebolag,HÄSTMOSSHULT 121  BROGÅRD,59891,VIMMERBY,,SE,,,,,,19840422,,,,active,,,,,,https://www.allabolag.se/194703242927
+SE,194704246299,Bostad Europa,47.91,,,,10,Aktiebolag,CARLHÄLL 1,61199,TYSTBERGA,,SE,,,,,,20120830,,,,active,,,,,,https://www.allabolag.se/194704246299
+SE,194807138617,SALA AUKTIONSKAMMARE,47.91,,,,10,Aktiebolag,ULLVI JUVASGATTU 7,79391,LEKSAND,,SE,,,,,,19881125,,,,active,,,,,,https://www.allabolag.se/194807138617
+SE,194808241345,RÄTTVIKS ANTIK,47.79,,47.91,,10,Aktiebolag,HINDRIKS VÄG 9,79570,VIKARBYN,,SE,,,,,,20030501,,,,9,status_code=9,,,,,https://www.allabolag.se/194808241345
+SE,194902167503,,47.91,,02.10,,10,Aktiebolag,GAMMELVÄGEN 4,82996,JÄTTENDAL,,SE,,,,,,20011203,,,,active,,,,,,https://www.allabolag.se/194902167503
+SE,194909166276,"TORSBY AUKTIONSFIRMA, OLLE VIKSTRÖM",47.91,,,,10,Aktiebolag,MUNKEBOL TORSLUND 1,68052,AMBJÖRBY,,SE,,,,,,19961104,,,,active,,,,,,https://www.allabolag.se/194909166276
+SE,194910282013,ALF EK AUKTIONER,47.91,,69.10,,10,Aktiebolag,BORGMÄSTAREGATAN 7  LGH 1001,59231,VADSTENA,,SE,,,,,,20030313,,,,active,,,,,,https://www.allabolag.se/194910282013
+SE,195001012482,S JOHNSSON EFTR.,47.91,,,,10,Aktiebolag,BACKAMO GLÄNTEBO 129,45991,LJUNGSKILE,,SE,,,,,,19940507,,,,active,,,,,,https://www.allabolag.se/195001012482
+SE,195006150303,M L Bodinger A&C Service,70.20,,47.91;56.21,,10,Aktiebolag,LINNÉGATAN 8  LGH 1204,11447,STOCKHOLM,,SE,,,,,,20050224,,,,active,,,,,,https://www.allabolag.se/195006150303
+SE,195008105594,BÄSTKUSTENS AUKTIONSTJÄNST,47.91,,,,10,Aktiebolag,HÄLSOVÄGEN 7,44497,SVENSHÖGEN,,SE,,,,,,19860723,,,,active,,,,,,https://www.allabolag.se/195008105594
+SE,195112024319,LFH-AUKTIONER,47.91,,47.92,,10,Aktiebolag,HARJAGERSVÄGEN 11,23254,ÅKARP,,SE,,,,,,20140227,,,,9,status_code=9,,,,,https://www.allabolag.se/195112024319
+SE,195312274839,AUKTIONS- & FASTIGHETSBYRÅ JAN ERIK AXELSSON,69.10,,81.10;77.32;47.91;68.31,,10,Aktiebolag,VÄSTRA ROLLSBO 110,44294,YTTERBY,,SE,,,,,,19860226,,,,active,,,,,,https://www.allabolag.se/195312274839
+SE,195403231953,NORRKÖPINGS AUKTIONSFIRMA,49.41,,47.91,,10,Aktiebolag,KAPRIFOLVÄGEN 51,60366,NORRKÖPING,,SE,,,,,,19850528,,,,active,,,,,,https://www.allabolag.se/195403231953
+SE,195412267113,"Nya Blötbergets Mekaniska verkstad, Lennart Hörk",47.91,,43.32,,10,Aktiebolag,SAXENVÄGEN 49 A,77270,SAXDALEN,,SE,,,,,,19821224,,,,active,,,,,,https://www.allabolag.se/195412267113
+SE,195504280271,"Wesths konst, ramar och antikviteter",47.55,,47.79;47.91;46.49;74.99,,10,Aktiebolag,WERGELANDSGATAN 11  LGH 1201,16848,BROMMA,,SE,,,,,,19970312,,,,active,,,,,,https://www.allabolag.se/195504280271
+SE,195605280105,,47.91,,,,10,Aktiebolag,KARLAVÄGEN 9,13547,TYRESÖ,,SE,,,,,,19971224,,,,active,,,,,,https://www.allabolag.se/195605280105
+SE,195705315116,AUKTIONSMÄKLAREN ANDERS G BJERKHEDE,47.91,,82.99,,10,Aktiebolag,FLYGHAMNSLYCKAN 4,42338,TORSLANDA,,SE,,,,,,20020921,,,,active,,,,,,https://www.allabolag.se/195705315116
+SE,195708211106,AUKTIONSHALLEN I LILLA BJÖRKET,01.50,,47.91;68.20,,10,Aktiebolag,LILLA BJÖRKET 7760,26492,KLIPPAN,,SE,,,,,,19961104,,,,active,,,,,,https://www.allabolag.se/195708211106
+SE,195710159400,Marina Walström Jurist,47.91,,47.12;47.92;90.11,,10,Aktiebolag,SMÄLTVERKSGATAN 197  LGH 1102,72474,VÄSTERÅS,,SE,,,,,,19980514,,,,active,,,,,,https://www.allabolag.se/195710159400
+SE,195711197839,ULF STRÖM NUMISMATICS,47.91,,47.12;47.92,,10,Aktiebolag,DROTTNINGGATAN 90 A LGH 1201,11136,STOCKHOLM,,SE,,,,,,19911217,,,,active,,,,,,https://www.allabolag.se/195711197839
+SE,195712167559,,47.91,,01.50,,10,Aktiebolag,TÖVSÄTTER 105,82461,FORSA,,SE,,,,,,19920826,,,,active,,,,,,https://www.allabolag.se/195712167559
+SE,195802241454,Röfors Auktioner,47.91,,47.12,,10,Aktiebolag,BRUKSGATAN 13,69572,RÖFORS,,SE,,,,,,19961104,,,,active,,,,,,https://www.allabolag.se/195802241454
+SE,195808194525,,47.91,,81.21,,10,Aktiebolag,SKÄRUM 120,52378,TRÄDET,,SE,,,,,,20090416,,,,active,,,,,,https://www.allabolag.se/195808194525
+SE,195905103536,,47.91,,,,10,Aktiebolag,FABRIKSGATAN 17,28331,OSBY,,SE,,,,,,20191014,,,,active,,,,,,https://www.allabolag.se/195905103536
+SE,195911108909,,02.10,,47.91,,10,Aktiebolag,STALLGATAN 15 G BV,93332,ARVIDSJAUR,,SE,,,,,,20100527,,,,active,,,,,,https://www.allabolag.se/195911108909
+SE,195912276275,BIL & HEM,47.76,,47.79;47.91;52.21,,10,Aktiebolag,LÖKENEGATAN 2,66434,GRUMS,,SE,,,,,,19900326,,,,active,,,,,,https://www.allabolag.se/195912276275
+SE,196003288385,Jonssonshandel,47.79,,47.91,,10,Aktiebolag,SMEDSTUGUGATAN 13 A LGH 1002,60213,NORRKÖPING,,SE,,,,,,20220610,,,,9,status_code=9,,,,,https://www.allabolag.se/196003288385
+SE,196004092570,BOXHOLMS AUKTIONSTJÄNST,47.91,,,,10,Aktiebolag,BRÅMÅLEN JÄGERSHOLM 1,57399,TRANÅS,,SE,,,,,,20000314,,,,active,,,,,,https://www.allabolag.se/196004092570
+SE,196004254030,KARLSSON'S AUKTIONER & ANTIK I TRELLEBORG,47.91,,49.42;81.21,,10,Aktiebolag,MOPSVÄGEN 1 B,23192,TRELLEBORG,,SE,,,,,,19901126,,,,active,,,,,,https://www.allabolag.se/196004254030
+SE,196006101676,,47.79,,86.93;47.91;47.79,,10,Aktiebolag,VITALISGATAN 12,61934,TROSA,,SE,,,,,,20060810,,,,active,,,,,,https://www.allabolag.se/196006101676
+SE,196011153902,Bergstrands Kontor- och Allservice,69.20,,47.91;81.21,,10,Aktiebolag,GÖINGEVÄGEN 38,28263,BJÄRNUM,,SE,,,,,,20100107,,,,active,,,,,,https://www.allabolag.se/196011153902
+SE,196101032313,Estetiska Kompaniet Galleri E.K.,47.79,,47.91;47.69;47.79,,10,Aktiebolag,REMNA EKGLÄNTAN 1,64291,FLEN,,SE,,,,,,20190703,,,,active,,,,,,https://www.allabolag.se/196101032313
+SE,196209012712,,47.79,,47.91;95.24,,10,Aktiebolag,RÖNNGATAN 8,34138,LJUNGBY,,SE,,,,,,19950326,,,,active,,,,,,https://www.allabolag.se/196209012712
+SE,196305138254,,47.91,,47.92,,10,Aktiebolag,KALL KALLVÄGEN 22,83793,JÄRPEN,,SE,,,,,,20190612,,,,active,,,,,,https://www.allabolag.se/196305138254
+SE,196310029431,,47.12,,47.91,,10,Aktiebolag,BELLEVUEVÄGEN 11,37433,KARLSHAMN,,SE,,,,,,20210917,,,,active,,,,,,https://www.allabolag.se/196310029431
+SE,196311196296,CH Andersson Affärskonsult,47.12,,77.32;47.91,,10,Aktiebolag,TUVGATAN 45  LGH 1101,58957,LINKÖPING,,SE,,,,,,19981008,,,,active,,,,,,https://www.allabolag.se/196311196296
+SE,196403276253,Kils Auktioner Bjarne Lundqvist,47.91,,,,10,Aktiebolag,RINGGATAN 1,66733,FORSHAGA,,SE,,,,,,20090115,,,,active,,,,,,https://www.allabolag.se/196403276253
+SE,196403307611,,02.10,,47.91,,10,Aktiebolag,JÄGMÄSTARVÄGEN 22,43895,HÄLLINGSJÖ,,SE,,,,,,19961104,,,,active,,,,,,https://www.allabolag.se/196403307611
+SE,196408312947,,85.59,,47.91,,10,Aktiebolag,BLODRISKAVÄGEN 6 C,23175,BEDDINGESTRAND,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/196408312947
+SE,196410265950,Karl-Henrik Linnert TS,47.91,,,,10,Aktiebolag,KRYSSGRÄND 29,23439,LOMMA,,SE,,,,,,20090115,,,,active,,,,,,https://www.allabolag.se/196410265950
+SE,196503088988,Ascendent,47.91,,86.96,,10,Aktiebolag,HAMMARBY 104,74791,ALUNDA,,SE,,,,,,20080117,,,,active,,,,,,https://www.allabolag.se/196503088988
+SE,196504251296,ARNBERGS SPORT & SPORTBYTE,47.79,,47.91,,10,Aktiebolag,HAGBACKSGATAN 23,78474,BORLÄNGE,,SE,,,,,,20030515,,,,9,status_code=9,,,,,https://www.allabolag.se/196504251296
+SE,196510077024,Stinas Bohagstömningar,47.92,,47.91,,10,Aktiebolag,VÄKTARSTIGEN 7,73134,KÖPING,,SE,,,,,,20120322,,,,active,,,,,,https://www.allabolag.se/196510077024
+SE,196604040045,,47.91,,,,10,Aktiebolag,SADELGATAN 8  LGH 1102,18376,TÄBY,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/196604040045
+SE,196604081916,,47.63,,47.91,,10,Aktiebolag,MALMVÄGEN 2 D,59750,ÅTVIDABERG,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/196604081916
+SE,196604108230,,70.20,,47.12;47.91,,10,Aktiebolag,FAGERBOVÄGEN 16,13463,INGARÖ,,SE,,,,,,20000912,,,,active,,,,,,https://www.allabolag.se/196604108230
+SE,196703286945,,47.91,,,,10,Aktiebolag,BRUNKEBERGSGATAN 8 B LGH 1102,41662,GÖTEBORG,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/196703286945
+SE,196706179360,match2m,46.48,,47.91;58.19;90.11,,10,Aktiebolag,JAKOBSDALSVÄGEN 27  LGH 1001,13152,NACKA STRAND,,SE,,,,,,20070730,,,,9,status_code=9,,,,,https://www.allabolag.se/196706179360
+SE,196706236814,,81.10,,43.32;47.91;43.60,,10,Aktiebolag,GAMMELGÅRDEN 110,88295,GRANINGE,,SE,,,,,,20230428,,,,active,,,,,,https://www.allabolag.se/196706236814
+SE,196707095938,VänerFys,86.95,,47.91,,10,Aktiebolag,LINGEBACKEVÄGEN 14,53156,LIDKÖPING,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/196707095938
+SE,196712268926,Helenas Bohag och Städ i Norr,47.12,,47.79;81.21;47.91;02.10,,10,Aktiebolag,LASARETTSGATAN 29 D LGH 1102,98234,GÄLLIVARE,,SE,,,,,,20200612,,,,active,,,,,,https://www.allabolag.se/196712268926
+SE,196805085153,,70.20,,46.90;03.11;43.12;47.91,,10,Aktiebolag,SJÖHED 160,44274,HARESTAD,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/196805085153
+SE,196901050200,,74.12,,69.10;90.39;18.13;47.91,,10,Aktiebolag,MANFRED BJÖRKQUISTS ALLÉ 2 G,19331,SIGTUNA,,SE,,,,,,20230303,,,,active,,,,,,https://www.allabolag.se/196901050200
+SE,196902262200,Global vision in Sweden,47.91,,,,10,Aktiebolag,EKÅSVÄGEN 8,42456,GUNNILSE,,SE,,,,,,20151015,,,,9,status_code=9,,,,,https://www.allabolag.se/196902262200
+SE,196912078232,,47.91,,,,10,Aktiebolag,REGEMENTSGATAN 17  LGH 1102,83141,ÖSTERSUND,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/196912078232
+SE,197004110289,Casa Aveline,47.55,,47.91,,10,Aktiebolag,ULRIKSGATAN 31,74234,ÖSTHAMMAR,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/197004110289
+SE,197006180215,Bohag1970,47.91,,52.26;82.92,,10,Aktiebolag,HJELTEGATAN 16 A LGH 1002,66230,ÅMÅL,,SE,,,,,,20240906,,,,9,status_code=9,,,,,https://www.allabolag.se/197006180215
+SE,197007288553,,77.22,,31.00;47.91,,10,Aktiebolag,RÅDHUSESPLANADEN 7 B LGH 1402,90328,UMEÅ,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/197007288553
+SE,197105195916,,47.91,,,,10,Aktiebolag,VÄSTORPSGATAN 1,52151,FLOBY,,SE,,,,,,20251024,,,,active,,,,,,https://www.allabolag.se/197105195916
+SE,197201157208,,47.91,,,,10,Aktiebolag,MALMVÄGEN 5,13547,TYRESÖ,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/197201157208
+SE,197203267872,Ådalens träverk,31.00,,31.00;47.79;31.00;47.91,,10,Aktiebolag,NÄSSOM 205,87296,BJÄRTRÅ,,SE,,,,,,20190606,,,,active,,,,,,https://www.allabolag.se/197203267872
+SE,197205254613,Västra Auktionsverket,47.91,,,,10,Aktiebolag,GRÅBOGATAN 7 A,56143,HUSKVARNA,,SE,,,,,,20160922,,,,9,status_code=9,,,,,https://www.allabolag.se/197205254613
+SE,197206138260,,47.91,,,,10,Aktiebolag,SKOLGATAN 2  LGH 1101,83159,ÖSTERSUND,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/197206138260
+SE,197310159343,Qvalité,47.69,,90.12;47.91;73.11,,10,Aktiebolag,SANDÅSVÄGEN 11,26362,VIKEN,,SE,,,,,,20090820,,,,active,,,,,,https://www.allabolag.se/197310159343
+SE,197402044916,,47.91,,,,10,Aktiebolag,DIAMANTVÄGEN 70,43732,LINDOME,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/197402044916
+SE,197405208971,,47.91,,47.27;47.92;01.50;47.27,,10,Aktiebolag,KUIVAKANGAS 7,95792,ÖVERTORNEÅ,,SE,,,,,,20050428,,,,active,,,,,,https://www.allabolag.se/197405208971
+SE,197410268911,Teachermek,25.53,,47.91;58.19;85.20,,10,Aktiebolag,SKULEBERGET 20,43345,PARTILLE,,SE,,,,,,20230526,,,,active,,,,,,https://www.allabolag.se/197410268911
+SE,197506274203,,47.91,,56.11;01.29;47.24;10.71,,10,Aktiebolag,KROKHUSVÄGEN 325  KOLLEBÄCKSGÅRDEN,26693,MUNKA-LJUNGBY,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/197506274203
+SE,197508235145,,47.91,,73.11,,10,Aktiebolag,SANDSJÖ 122,92492,BLATTNICKSELE,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/197508235145
+SE,197512154035,,47.91,,,,10,Aktiebolag,RÖNNEBERGAVÄGEN 45 B LGH 1001,24134,ESLÖV,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/197512154035
+SE,197512202412,Inextor,47.91,,70.20,,10,Aktiebolag,HULUÄNG 8 D LGH 1202,55629,JÖNKÖPING,,SE,,,,,,20120614,,,,active,,,,,,https://www.allabolag.se/197512202412
+SE,197601223550,,02.10,,47.12;46.47;47.91,,10,Aktiebolag,DUBBARP 3595,28391,OSBY,,SE,,,,,,20140327,,,,active,,,,,,https://www.allabolag.se/197601223550
+SE,197605301972,,47.91,,,,10,Aktiebolag,LÅNGTORPSVÄGEN 21,60375,NORRKÖPING,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/197605301972
+SE,197610240421,,47.91,,,,10,Aktiebolag,BJÖRKVALLAVÄGEN 95,19439,UPPLANDS VÄSBY,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/197610240421
+SE,197611020616,,47.91,,,,10,Aktiebolag,GRÖNLINGENS VÄG 24,17462,SUNDBYBERG,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/197611020616
+SE,197611053377,,47.21,,47.91;56.12,,10,Aktiebolag,SKEPPARNS VÄG 35,43248,VARBERG,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/197611053377
+SE,197709156801,,47.91,,,,10,Aktiebolag,BJÖRKHAGSVÄGEN 67 A,18635,VALLENTUNA,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/197709156801
+SE,197710147120,Hela Dig Värmland,96.23,,85.51;47.12;47.91,,10,Aktiebolag,BERGSLAGSTORGET 2 D LGH 1201,68231,FILIPSTAD,,SE,,,,,,20180215,,,,active,,,,,,https://www.allabolag.se/197710147120
+SE,197711082649,,47.91,,69.20;43.99;82.10,,10,Aktiebolag,LÅNGEKEN 402,19592,MÄRSTA,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/197711082649
+SE,197802031034,,62.20,,47.91;59.20,,10,Aktiebolag,JUMKILS-DALKARLSBO 1,74386,BÄLINGE,,SE,,,,,,20250613,,,,active,,,,,,https://www.allabolag.se/197802031034
+SE,197805090722,,47.91,,,,10,Aktiebolag,PENNYGÅNGEN 35  LGH 1101,41482,GÖTEBORG,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/197805090722
+SE,197809216802,,47.91,,,,10,Aktiebolag,HÅLVÄGEN 24  LGH 1702,14753,TUMBA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/197809216802
+SE,197810188859,,47.91,,62.90,,10,Aktiebolag,EKENSBERGSVÄGEN 97  LGH 1102,16931,SOLNA,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/197810188859
+SE,197901172515,Masters TNZ,46.71,,47.91;56.40,,10,Aktiebolag,LARS KAGGSGATAN 53  LGH 1302,50442,BORÅS,,SE,,,,,,20191009,,,,active,,,,,,https://www.allabolag.se/197901172515
+SE,197907022185,,47.64,,47.91,,10,Aktiebolag,PARALLELLVÄGEN 9 E LGH 1202,43335,PARTILLE,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/197907022185
+SE,197907302447,,43.35,,47.52;47.91,,10,Aktiebolag,MELLANGATAN 1,36154,VISSEFJÄRDA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/197907302447
+SE,197909140415,,46.39,,47.91,,10,Aktiebolag,RUSTHÅLLAREVÄGEN 7  LGH 1202,19278,SOLLENTUNA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/197909140415
+SE,197912053589,,47.91,,,,10,Aktiebolag,SKEPPARGATAN 77  LGH 1303,11530,STOCKHOLM,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/197912053589
+SE,197912215568,,47.91,,,,10,Aktiebolag,NORRA KUNGSGATAN 31  LGH 1004,46430,MELLERUD,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/197912215568
+SE,198001112732,,47.91,,90.11,,10,Aktiebolag,KARIS LYCKA 5 A,43351,ÖJERSJÖ,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/198001112732
+SE,198004206895,,47.91,,,,10,Aktiebolag,STORSKOGSVÄGEN 68  LGH 1001,14432,RÖNNINGE,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198004206895
+SE,198011109322,,47.91,,,,10,Aktiebolag,SÖDRA LÅNGGATAN 21 C,16959,SOLNA,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198011109322
+SE,198103102516,,47.91,,,,10,Aktiebolag,LÄSTMAKARGATAN 5 B LGH 1203,75434,UPPSALA,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/198103102516
+SE,198103207836,Laskari Media,73.11,,47.91,,10,Aktiebolag,OLSTORPSVÄGEN 1,63508,ESKILSTUNA,,SE,,,,,,20180920,,,,active,,,,,,https://www.allabolag.se/198103207836
+SE,198104263788,Oliver & Loov,59.11,,47.91,,10,Aktiebolag,VILDSVINSVÄGEN 10 A,64735,MARIEFRED,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198104263788
+SE,198105074978,,47.91,,,,10,Aktiebolag,GULDRINGEN 15  LGH 1203,42652,VÄSTRA FRÖLUNDA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198105074978
+SE,198108267355,Goeini,47.91,,,,10,Aktiebolag,DOKTOR SALÉNS GATA 17  LGH 1201,41322,GÖTEBORG,,SE,,,,,,20100812,,,,active,,,,,,https://www.allabolag.se/198108267355
+SE,198109218712,,47.11,,47.91,,10,Aktiebolag,STORGATAN 50  LGH 1604,17152,SOLNA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/198109218712
+SE,198112175024,,74.12,,90.12;85.59;47.91;74.11,,10,Aktiebolag,SMÖRBLOMSVÄGEN 8,44370,GRÅBO,,SE,,,,,,20231027,,,,active,,,,,,https://www.allabolag.se/198112175024
+SE,198201227587,Eemsans Design,01.47,,13.92;47.91,,10,Aktiebolag,FÄBOVÄGEN 21,81792,BERGBY,,SE,,,,,,20150205,,,,active,,,,,,https://www.allabolag.se/198201227587
+SE,198204060274,,47.91,,,,10,Aktiebolag,BLOMMELUNDSVÄGEN 3  LGH 0902,19456,UPPLANDS VÄSBY,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198204060274
+SE,198211215994,,47.91,,,,10,Aktiebolag,EVA ÅSBRINKS GATA 7,53232,SKARA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198211215994
+SE,198307228208,,02.10,,47.91,,10,Aktiebolag,PUTTERSBOVÄGEN 3,84271,YTTERHOGDAL,,SE,,,,,,20230120,,,,active,,,,,,https://www.allabolag.se/198307228208
+SE,198308041352,Crevida,47.91,,18.12,,10,Aktiebolag,PLANGATAN 2,67331,CHARLOTTENBERG,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198308041352
+SE,198308137317,,47.91,,,,10,Aktiebolag,ERIKSGRÄND 1  LGH 1204,17714,JÄRFÄLLA,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/198308137317
+SE,198309150731,,47.91,,,,10,Aktiebolag,VALLHORNSVÄGEN 16  LGH 1305,14232,SKOGÅS,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/198309150731
+SE,198309215203,,47.91,,,,10,Aktiebolag,ÅRHUSGATAN 61,16445,KISTA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/198309215203
+SE,198312294914,,47.91,,,,10,Aktiebolag,HÖGLANDSTORGET 8  LGH 1203,16771,BROMMA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198312294914
+SE,198406175607,,47.91,,62.10,,10,Aktiebolag,PÅRYDSGATAN 44,38850,PÅRYD,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198406175607
+SE,198407167116,,02.10,,47.91,,10,Aktiebolag,SÄTRA LILL SÄTRAS VÄG 22,79591,RÄTTVIK,,SE,,,,,,20190529,,,,active,,,,,,https://www.allabolag.se/198407167116
+SE,198408100900,,47.91,,,,10,Aktiebolag,RINGVÄGEN 89 A LGH 1507,11861,STOCKHOLM,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/198408100900
+SE,198412304712,,47.91,,62.10;70.20,,10,Aktiebolag,PRIMULAVÄGEN 6,34334,ÄLMHULT,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/198412304712
+SE,198502086674,,47.91,,47.12;81.10;81.21,,10,Aktiebolag,STORGATAN 26,69333,DEGERFORS,,SE,,,,,,20220225,,,,active,,,,,,https://www.allabolag.se/198502086674
+SE,198503040357,,95.31,,47.82;95.32;47.91;16.28,,10,Aktiebolag,ASKARVIKSVÄGEN 14,13461,INGARÖ,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/198503040357
+SE,198503061296,,47.91,,,,10,Aktiebolag,VALHALLAVÄGEN 41 B LGH 1302,89138,ÖRNSKÖLDSVIK,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/198503061296
+SE,198503196357,,47.91,,,,10,Aktiebolag,LJUSKÄRRSVÄGEN 79  LGH 1102,13331,SALTSJÖBADEN,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/198503196357
+SE,198504146039,,47.91,,,,10,Aktiebolag,OLOF JÖNSSONS GRÄND 4  LGH 1002,16553,HÄSSELBY,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/198504146039
+SE,198506280141,,47.91,,96.99,,10,Aktiebolag,BACKVÄGEN 3,81492,SKUTSKÄR,,SE,,,,,,20251121,,,,active,,,,,,https://www.allabolag.se/198506280141
+SE,198507038191,,49.33,,95.31;47.91,,10,Aktiebolag,OXELVÄGEN 36  LGH 1601,13831,ÄLTA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198507038191
+SE,198511034038,,47.91,,,,10,Aktiebolag,RÄTTAREVÄGEN 72,26353,LERBERGET,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198511034038
+SE,198602090394,unroti,27.40,,22.26;32.99;47.91,,10,Aktiebolag,VIUDDSVÄGEN 41,60597,NORRKÖPING,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/198602090394
+SE,198602186978,,47.91,,55.20;82.99,,10,Aktiebolag,ÄNGELSBERGSVÄGEN 36,73790,ÄNGELSBERG,,SE,,,,,,20151217,,,,active,,,,,,https://www.allabolag.se/198602186978
+SE,198604017510,,72.10,,47.79;09.90;47.91;55.30,,10,Aktiebolag,APOTEKSGATAN 2  LGH 1202,82630,SÖDERHAMN,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198604017510
+SE,198606221474,,47.91,,,,10,Aktiebolag,ARRHENIUSGATAN 26  LGH 1002,39252,KALMAR,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198606221474
+SE,198607175612,Nylanders Auktioner,47.91,,,,10,Aktiebolag,POSTSTIGEN 3,51277,SEXDREGA,,SE,,,,,,20201002,,,,active,,,,,,https://www.allabolag.se/198607175612
+SE,198608207828,,14.29,,47.91,,10,Aktiebolag,HUMBLEGATAN 20 A LGH 1803,17239,SUNDBYBERG,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/198608207828
+SE,198608254861,Lind Arkitektur & gestaltning,71.11,,47.78;32.99;81.30;47.91,,10,Aktiebolag,RÅDA PORTAR 103,43532,MÖLNLYCKE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/198608254861
+SE,198609250066,,47.91,,,,10,Aktiebolag,BJÖRKSUNDSSLINGAN 34 C LGH 1001,12431,BANDHAGEN,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/198609250066
+SE,198704224115,Linvin & Co,47.91,,,,10,Aktiebolag,LILLA VARVSGATAN 14  LGH 2905 TURNING TORSO,21115,MALMÖ,,SE,,,,,,20070524,,,,active,,,,,,https://www.allabolag.se/198704224115
+SE,198705122748,Tairez,56.21,,47.91;81.21,,10,Aktiebolag,GÄRDESGATAN 4  LGH 1001,44132,ALINGSÅS,,SE,,,,,,20251128,,,,active,,,,,,https://www.allabolag.se/198705122748
+SE,198706077958,,47.91,,,,10,Aktiebolag,KLOCKARVÄGEN 93  LGH 1603,15162,SÖDERTÄLJE,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/198706077958
+SE,198706210989,,46.90,,47.91,,10,Aktiebolag,EKGÅRDEN 25  LGH 1001,43531,MÖLNLYCKE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/198706210989
+SE,198707120419,,47.91,,,,10,Aktiebolag,FÄNRIK STÅLS GATA 58,75439,UPPSALA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198707120419
+SE,198707177591,,47.91,,47.79;95.21,,10,Aktiebolag,KEDJEVÄGEN 6,82998,HASSELA,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/198707177591
+SE,198708038925,Mini Living 21,47.12,,46.49;47.91,,10,Aktiebolag,BÖRJE SALMINGS GATA 12 A,98139,KIRUNA,,SE,,,,,,20140213,,,,active,,,,,,https://www.allabolag.se/198708038925
+SE,198708253946,,47.91,,,,10,Aktiebolag,UNIFORMSVÄGEN 13,27172,KÖPINGEBRO,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198708253946
+SE,198709023934,,47.91,,,,10,Aktiebolag,HÖRLINS VÄG 34,27460,RYDSGÅRD,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198709023934
+SE,198711031628,,01.62,,32.99;47.91,,10,Aktiebolag,KÄLLVÄGEN 2,61175,ENSTABERGA,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198711031628
+SE,198711303506,,47.91,,,,10,Aktiebolag,GÄRDESGATAN 26 B LGH 1102,34332,ÄLMHULT,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/198711303506
+SE,198807257178,,47.91,,,,10,Aktiebolag,PRILYCKEGATAN 117 D,42532,HISINGS KÄRRA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198807257178
+SE,198811161978,,47.91,,46.90,,10,Aktiebolag,PATRULLGATAN 19,59173,MOTALA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/198811161978
+SE,198812120569,,58.29,,47.91;82.99,,10,Aktiebolag,LILJEVALCHSGATAN 37  LGH 1203,15145,SÖDERTÄLJE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198812120569
+SE,198903040577,Feiring E-Com,47.91,,,,10,Aktiebolag,BALTZAR VON PLATENS GATA 7 C LGH 1305,11242,STOCKHOLM,,SE,,,,,,20220225,,,,active,,,,,,https://www.allabolag.se/198903040577
+SE,198904103994,,47.91,,,,10,Aktiebolag,DALBY 511  DALBYHOLM,24794,DALBY,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198904103994
+SE,198904215301,,47.91,,32.99,,10,Aktiebolag,SLÅTTERVÄGEN 12,81493,SKUTSKÄR,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/198904215301
+SE,198905279017,,47.91,,,,10,Aktiebolag,FILIPSTADSBACKEN 36  LGH 1603,12343,FARSTA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/198905279017
+SE,198908083895,,47.91,,,,10,Aktiebolag,ALBERT ENGSTRÖMS GATA 73,60378,NORRKÖPING,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/198908083895
+SE,198911023516,,47.91,,,,10,Aktiebolag,FRYKHOLMSGATAN 19 B LGH 1103,28131,HÄSSLEHOLM,,SE,,,,,,20210813,,,,active,,,,,,https://www.allabolag.se/198911023516
+SE,198911214784,Wanna Logistics,47.91,,,,10,Aktiebolag,TÅGGRÄND 1  LGH 1101,23440,LOMMA,,SE,,,,,,20150507,,,,active,,,,,,https://www.allabolag.se/198911214784
+SE,199001240812,,18.12,,74.14;47.91,,10,Aktiebolag,FORNFORSKARGATAN 112,72353,VÄSTERÅS,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/199001240812
+SE,199001261313,Polydapt,32.99,,47.91;74.11,,10,Aktiebolag,BRUNNBY MYRTORPET 344,74194,KNIVSTA,,SE,,,,,,20250919,,,,active,,,,,,https://www.allabolag.se/199001261313
+SE,199004180080,,47.91,,,,10,Aktiebolag,BRYSSELKÅLSVÄGEN 35,58276,LINKÖPING,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/199004180080
+SE,199006273230,,47.91,,,,10,Aktiebolag,VALLHORNSVÄGEN 4  LGH 1504,14232,SKOGÅS,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/199006273230
+SE,199008101413,Seidr Prints,47.91,,,,10,Aktiebolag,KOLONIVÄGEN 2 A LGH 1202,82450,HUDIKSVALL,,SE,,,,,,20250704,,,,active,,,,,,https://www.allabolag.se/199008101413
+SE,199008271976,,47.91,,,,10,Aktiebolag,FÅGELBACKSGATAN 11 C LGH 1102,21744,MALMÖ,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/199008271976
+SE,199010223569,,47.61,,47.91,,10,Aktiebolag,STOCKE 5,35592,VÄXJÖ,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199010223569
+SE,199012022548,,47.91,,58.19,,10,Aktiebolag,MUSEIVÄGEN 9 A,82730,LJUSDAL,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199012022548
+SE,199012073392,,47.91,,,,10,Aktiebolag,LOFOTENGATAN 15  LGH 1303,16433,KISTA,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199012073392
+SE,199012261070,,47.91,,74.12;62.20;74.30;15.12,,10,Aktiebolag,SLÅTTERÄNGSVÄGEN 6,18462,ÅKERSBERGA,,SE,,,,,,20240322,,,,active,,,,,,https://www.allabolag.se/199012261070
+SE,199104133682,,47.91,,,,10,Aktiebolag,ÅNÄSVÄGEN 21 C LGH 1001,41668,GÖTEBORG,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199104133682
+SE,199105032727,BigLittleMiracles,47.91,,,,10,Aktiebolag,NÄRTUNAVÄGEN 93,76294,RIMBO,,SE,,,,,,20230908,,,,active,,,,,,https://www.allabolag.se/199105032727
+SE,199105243217,Lion Consulting,70.20,,46.90;47.91;74.99;96.99,,10,Aktiebolag,LACKERARGRÄND 3  LGH 1503,14146,HUDDINGE,,SE,,,,,,20231124,,,,9,status_code=9,,,,,https://www.allabolag.se/199105243217
+SE,199106082473,,47.91,,,,10,Aktiebolag,BENGT EMILS VÄG 1,43297,ROLFSTORP,,SE,,,,,,20140710,,,,active,,,,,,https://www.allabolag.se/199106082473
+SE,199109050618,Uppsala Knivslip,47.91,,73.11,,10,Aktiebolag,MURARGATAN 23  LGH 1104,75437,UPPSALA,,SE,,,,,,20210903,,,,active,,,,,,https://www.allabolag.se/199109050618
+SE,199112072229,D. E. JULIN,47.91,,90.13,,10,Aktiebolag,HAGALUNDSGATAN 25,57171,ANNEBERG,,SE,,,,,,20200409,,,,active,,,,,,https://www.allabolag.se/199112072229
+SE,199201104537,,47.71,,47.91;90.39;18.12,,10,Aktiebolag,ÄRINGSVÄGEN 17,30253,HALMSTAD,,SE,,,,,,20250704,,,,active,,,,,,https://www.allabolag.se/199201104537
+SE,199201128320,,85.51,,47.91,,10,Aktiebolag,GULDSMEDSGATAN 26  LGH 1002,25246,HELSINGBORG,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199201128320
+SE,199205120646,,47.91,,,,10,Aktiebolag,SKODONSVÄGEN 8  LGH 1001,12677,HÄGERSTEN,,SE,,,,,,20260109,,,,active,,,,,,https://www.allabolag.se/199205120646
+SE,199206094410,Sonny Nyströms Reseförmedling,47.91,,,,10,Aktiebolag,PLATÅVÄGEN 19  LGH 1202,38243,NYBRO,,SE,,,,,,20161006,,,,9,status_code=9,,,,,https://www.allabolag.se/199206094410
+SE,199208071598,,47.91,,,,10,Aktiebolag,ÖSTRA KYVIKSVÄGEN 16,42930,KULLAVIK,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199208071598
+SE,199208218777,,47.91,,,,10,Aktiebolag,BERGMÄSTAREGATAN 27 A LGH 1102,79171,FALUN,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199208218777
+SE,199209304741,Beauty Expansion,96.22,,47.91;86.95;96.23,,10,Aktiebolag,MUNKAVÄGEN 18  LGH 1101,25247,HELSINGBORG,,SE,,,,,,20210205,,,,active,,,,,,https://www.allabolag.se/199209304741
+SE,199211164521,,47.91,,,,10,Aktiebolag,SILVERSTIGEN 2  LGH 1102,79156,FALUN,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/199211164521
+SE,199301036654,,47.91,,,,10,Aktiebolag,SKOGÄNGSVÄGEN 31 J LGH 1201,16348,SPÅNGA,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199301036654
+SE,199301105715,,47.91,,90.12,,10,Aktiebolag,STORFORSPLAN 3  LGH 1301,12347,FARSTA,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199301105715
+SE,199302233284,,47.91,,70.20;74.20,,10,Aktiebolag,BRÄNN-EKEBY LÖVHAGENS SKOLA 1 B LGH 1102,61192,NYKÖPING,,SE,,,,,,20220826,,,,active,,,,,,https://www.allabolag.se/199302233284
+SE,199309080506,,47.55,,74.11;47.91;47.77;47.92,,10,Aktiebolag,BRYGGVÄGEN 10  LGH 1101,11771,STOCKHOLM,,SE,,,,,,20240426,,,,active,,,,,,https://www.allabolag.se/199309080506
+SE,199311077110,,47.91,,,,10,Aktiebolag,TÖRNSKÄRSGATAN 2 C LGH 1202,21744,MALMÖ,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199311077110
+SE,199311260401,,47.91,,46.49,,10,Aktiebolag,GRYTTINGE 1241,26890,SVALÖV,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199311260401
+SE,199311308853,,47.91,,,,10,Aktiebolag,BURES GATA 27  LGH 1410,21534,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199311308853
+SE,199312094759,Arcturus Auktioner,47.92,,47.91;81.21,,10,Aktiebolag,HÄRADSVÄGEN 8,83341,HAMMERDAL,,SE,,,,,,20250124,,,,active,,,,,,https://www.allabolag.se/199312094759
+SE,199312149025,,47.12,,47.78;47.69;47.69;47.91,,10,Aktiebolag,LENNART TORSTENSSONSGATAN 2  LGH 0904,41256,GÖTEBORG,,SE,,,,,,20250905,,,,active,,,,,,https://www.allabolag.se/199312149025
+SE,199312255616,,47.91,,,,10,Aktiebolag,FREDSGATAN 13  LGH 1403,70362,ÖREBRO,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199312255616
+SE,199401136156,,47.91,,,,10,Aktiebolag,KLOSTERGATAN 33 B LGH 1302,70339,ÖREBRO,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199401136156
+SE,199402283916,,47.91,,,,10,Aktiebolag,SKOLSPÅRET 15  LGH 1304,42431,ANGERED,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199402283916
+SE,199403146146,,47.91,,18.12;82.10,,10,Aktiebolag,FLURKMARK 603,90594,UMEÅ,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/199403146146
+SE,199405062291,,18.12,,47.91;74.12,,10,Aktiebolag,KUNGSGÅRDSVÄGEN 17 B LGH 1001,39237,KALMAR,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/199405062291
+SE,199405170219,,47.91,,,,10,Aktiebolag,GREPVÄGEN 9,63369,SKOGSTORP,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199405170219
+SE,199405241697,,47.78,,47.91;47.79,,10,Aktiebolag,BANGATAN 10 C LGH 1202,41463,GÖTEBORG,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/199405241697
+SE,199405246795,,47.91,,,,10,Aktiebolag,KÄLLÄNGSVÄGEN 54  LGH 1102,18144,LIDINGÖ,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199405246795
+SE,199405251365,,47.77,,47.24;47.91;47.25;62.20,,10,Aktiebolag,HÖGALIDSGATAN 50  LGH 1202,11730,STOCKHOLM,,SE,,,,,,20250711,,,,active,,,,,,https://www.allabolag.se/199405251365
+SE,199406037078,,47.91,,59.12,,10,Aktiebolag,BRUNNSHÖGSGATAN 9 C LGH 1107,22481,LUND,,SE,,,,,,20220520,,,,active,,,,,,https://www.allabolag.se/199406037078
+SE,199406049370,,47.91,,,,10,Aktiebolag,ODENGATAN 28  LGH 1002,56132,HUSKVARNA,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199406049370
+SE,199407177311,,47.91,,,,10,Aktiebolag,STRÅGATAN 11  LGH 1002,55473,JÖNKÖPING,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199407177311
+SE,199407310177,Halva eller Nu,47.71,,47.91;63.10;73.12,,10,Aktiebolag,GRIBBYLUNDSVÄGEN 42 C,18765,TÄBY,,SE,,,,,,20160205,,,,9,status_code=9,,,,,https://www.allabolag.se/199407310177
+SE,199408045921,,85.59,,47.91;58.11,,10,Aktiebolag,BJÖRNEBORGSVÄGEN 11  LGH 1101,12263,ENSKEDE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199408045921
+SE,199411233589,,47.91,,,,10,Aktiebolag,OXENSTIERNAS ALLÉ 17  LGH 1202,17464,SUNDBYBERG,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199411233589
+SE,199412202468,smaecom,47.91,,53.20;62.90,,10,Aktiebolag,VATTENGATAN 32  LGH 1102,60220,NORRKÖPING,,SE,,,,,,20220422,,,,active,,,,,,https://www.allabolag.se/199412202468
+SE,199501178579,Antech Studios,47.91,,71.12,,10,Aktiebolag,APELGATAN 3,55466,JÖNKÖPING,,SE,,,,,,20150312,,,,active,,,,,,https://www.allabolag.se/199501178579
+SE,199504204422,,85.59,,73.11;47.91,,10,Aktiebolag,KARLAVÄGEN 84 A LGH 1301,11522,STOCKHOLM,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199504204422
+SE,199506010074,Hamnens Gatukök,56.12,,47.91,,10,Aktiebolag,ÖSTRA MIDVINTERSGATAN 16  LGH 1901,41542,GÖTEBORG,,SE,,,,,,20200814,,,,active,,,,,,https://www.allabolag.se/199506010074
+SE,199506033068,,47.91,,,,10,Aktiebolag,VÄNORTSGATAN 83  LGH 1001,75264,UPPSALA,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199506033068
+SE,199506262352,,47.91,,,,10,Aktiebolag,NORRBACKAGATAN 42  LGH 1002,11334,STOCKHOLM,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199506262352
+SE,199506304717,,47.91,,62.10;59.11,,10,Aktiebolag,FORSKNINGSRINGEN 79 A LGH 1305,17461,SUNDBYBERG,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199506304717
+SE,199508062362,,73.11,,74.12;59.11;47.91;90.12,,10,Aktiebolag,FJÄRILSVÄGEN 7,18438,ÅKERSBERGA,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/199508062362
+SE,199511075245,,47.91,,,,10,Aktiebolag,TRÅNGSUNDSVÄGEN 4 A LGH 1701,14267,TRÅNGSUND,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199511075245
+SE,199511183270,,47.91,,,,10,Aktiebolag,GRANITVÄGEN 27 B LGH 1003,57737,HULTSFRED,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199511183270
+SE,199601024475,,47.91,,,,10,Aktiebolag,BOLSHEDENS INDUSTRIVÄG 38,42750,BILLDAL,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/199601024475
+SE,199606784511,,47.91,,,,10,Aktiebolag,KLAXÅS KRÖKERUD 1,66592,KIL,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/199606784511
+SE,199608275989,,47.91,,,,10,Aktiebolag,GUNNAREDSTERRASSEN 119,42466,ANGERED,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/199608275989
+SE,199609121745,,47.91,,,,10,Aktiebolag,BLOCKVÄGEN 15  LGH 1201,82434,HUDIKSVALL,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/199609121745
+SE,199609206041,,70.20,,47.91,,10,Aktiebolag,INFANTERIGATAN 17  LGH 1902,17159,SOLNA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199609206041
+SE,199610221005,,47.91,,,,10,Aktiebolag,STORA KVARNGATAN 10  LGH 1302,21129,MALMÖ,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199610221005
+SE,199611215337,,47.91,,,,10,Aktiebolag,RÖNNBÄRSVÄGEN 13  LGH 1202,19632,KUNGSÄNGEN,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199611215337
+SE,199612095464,,47.91,,,,10,Aktiebolag,DUROVÄGEN 47 D,80628,GÄVLE,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199612095464
+SE,199701061245,AD Blomdesign,47.76,,47.91,,10,Aktiebolag,BERGSGATAN 14 A LGH 1103,15241,SÖDERTÄLJE,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/199701061245
+SE,199704132555,TPCSWE,47.91,,,,10,Aktiebolag,SANDSPÅRET 7  LGH 1101,42431,ANGERED,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199704132555
+SE,199709131461,,69.20,,73.12;47.91,,10,Aktiebolag,SAXHYTTAN 122,71294,GRYTHYTTAN,,SE,,,,,,20210326,,,,active,,,,,,https://www.allabolag.se/199709131461
+SE,199709305438,Auktionsverk Småland,47.91,,81.10;47.92;81.21,,10,Aktiebolag,EKSJÖVÄGEN 8  DAMMBO,57599,BRUZAHOLM,,SE,,,,,,20240322,,,,active,,,,,,https://www.allabolag.se/199709305438
+SE,199710049512,,74.12,,59.11;47.91,,10,Aktiebolag,FJÄDERHARVSGATAN 19  LGH 1001,42466,ANGERED,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199710049512
+SE,199711096181,,47.91,,,,10,Aktiebolag,TORNFALKSGATAN 10 B LGH 1601,21560,MALMÖ,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/199711096181
+SE,199802124199,Prudentia Futuri,43.34,,47.12;47.91,,10,Aktiebolag,EKSÄTRAVÄGEN 475  LGH 1303,12738,SKÄRHOLMEN,,SE,,,,,,20240412,,,,active,,,,,,https://www.allabolag.se/199802124199
+SE,199805153310,Chesly,47.91,,,,10,Aktiebolag,KYRKOGATAN 2 E LGH 1301,37132,KARLSKRONA,,SE,,,,,,20171229,,,,active,,,,,,https://www.allabolag.se/199805153310
+SE,199806094950,,47.91,,,,10,Aktiebolag,REGEMENTSGATAN 47 A LGH 1201,27145,YSTAD,,SE,,,,,,20250926,,,,active,,,,,,https://www.allabolag.se/199806094950
+SE,199807025615,,47.91,,,,10,Aktiebolag,KAKELVÄGEN 22  BV,15155,SÖDERTÄLJE,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199807025615
+SE,199807103982,,47.91,,,,10,Aktiebolag,FORVÄGEN 37  LGH 1103,14551,NORSBORG,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/199807103982
+SE,199807280962,,47.91,,,,10,Aktiebolag,WRF 796-7 BILLO,10643,STOCKHOLM,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199807280962
+SE,199808306212,,47.91,,,,10,Aktiebolag,KRYDDVÄGEN 54  LGH 1308,42461,ANGERED,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199808306212
+SE,199811048793,,47.91,,95.31,,10,Aktiebolag,HASSELGATAN 39  LGH 1502,19437,UPPLANDS VÄSBY,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199811048793
+SE,199811303529,Sarasdjurbutik,47.76,,47.91,,10,Aktiebolag,VARBERGSVÄGEN 18  LGH 1301,50430,BORÅS,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199811303529
+SE,199902018820,,47.91,,47.79,,10,Aktiebolag,THUNSTRÖMS VÄG 12  LGH 1101,13131,NACKA,,SE,,,,,,20251219,,,,active,,,,,,https://www.allabolag.se/199902018820
+SE,199902138198,,47.91,,,,10,Aktiebolag,VARVSVÄGEN 11  LGH 1008,14330,VÅRBY,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/199902138198
+SE,199904132496,,46.85,,47.91,,10,Aktiebolag,KYRKGATAN 25  LGH 1206,83150,ÖSTERSUND,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199904132496
+SE,199904264737,,47.77,,95.25;47.91,,10,Aktiebolag,CENTRALVÄGEN 47 K,15371,HÖLÖ,,SE,,,,,,20260109,,,,active,,,,,,https://www.allabolag.se/199904264737
+SE,199904287159,,47.91,,,,10,Aktiebolag,RINGVÄGEN 15 B LGH 1001,66431,GRUMS,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/199904287159
+SE,199905279577,Uppgrejda,47.91,,74.11,,10,Aktiebolag,RUDBECKSGATAN 123  LGH 1902,70280,ÖREBRO,,SE,,,,,,20250425,,,,active,,,,,,https://www.allabolag.se/199905279577
+SE,199906242749,,73.11,,47.91,,10,Aktiebolag,AHRENBERGSGATAN 18 B LGH 1202,41673,GÖTEBORG,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199906242749
+SE,199906260634,,47.91,,,,10,Aktiebolag,EMIL LINDELLS VÄG 26  LGH 1601,35257,VÄXJÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/199906260634
+SE,199908062459,,47.91,,,,10,Aktiebolag,ALHAGSVÄGEN 52  LGH 1202,14559,NORSBORG,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199908062459
+SE,199910040063,,47.91,,,,10,Aktiebolag,STORA NORREGATAN 58  LGH 1002,26133,LANDSKRONA,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/199910040063
+SE,199911104132,,47.91,,,,10,Aktiebolag,KYRKGATAN 25  LGH 1006,83150,ÖSTERSUND,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/199911104132
+SE,199911110030,,47.91,,,,10,Aktiebolag,VALBOGATAN 9 B LGH 1203,45335,LYSEKIL,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/199911110030
+SE,199911241777,,47.91,,,,10,Aktiebolag,VÄRDSHUSGRÄND 1 B LGH 1203,76150,NORRTÄLJE,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/199911241777
+SE,200001027903,,47.91,,,,10,Aktiebolag,ODENSALAVÄGEN 40 C LGH 1102,19543,MÄRSTA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200001027903
+SE,200002184976,,47.91,,,,10,Aktiebolag,KORNSTIGEN 23 C LGH 1101,78452,BORLÄNGE,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/200002184976
+SE,200003057072,,70.20,,62.20;47.91;62.10;73.11,,10,Aktiebolag,ÖSTERMALMSGATAN 24  LGH 1202,59135,MOTALA,,SE,,,,,,20250613,,,,active,,,,,,https://www.allabolag.se/200003057072
+SE,200005291190,,47.91,,,,10,Aktiebolag,BÖRRINGEVÄGEN 101,23333,SVEDALA,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/200005291190
+SE,200006158299,,47.91,,,,10,Aktiebolag,HOVSLAGAREGATAN 24  LGH 1203,46162,TROLLHÄTTAN,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200006158299
+SE,200007185515,,47.91,,,,10,Aktiebolag,GÖTETORPSVÄGEN 90,66340,HAMMARÖ,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200007185515
+SE,200007185630,,47.91,,47.81,,10,Aktiebolag,HÄRADSVÄGEN 21,96149,BODEN,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200007185630
+SE,200008287872,,47.91,,,,10,Aktiebolag,GÅNGLÅTEN 36  LGH 1303,42146,VÄSTRA FRÖLUNDA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200008287872
+SE,200008304495,,47.91,,,,10,Aktiebolag,TORSVÄGEN 4,19452,UPPLANDS VÄSBY,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/200008304495
+SE,200012099693,,47.91,,,,10,Aktiebolag,BWL 821-R BILLO,10643,STOCKHOLM,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200012099693
+SE,200012238036,,47.91,,,,10,Aktiebolag,RÄNNILSVÄGEN 2 B LGH 1203,15257,SÖDERTÄLJE,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/200012238036
+SE,200103094579,,22.26,,47.91,,10,Aktiebolag,YXVÄGEN 2 C VÅN 1,26395,FARHULT,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200103094579
+SE,200104022116,,47.91,,,,10,Aktiebolag,STORGATAN 19  LGH 1202,64831,HÄLLEFORSNÄS,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200104022116
+SE,200104103858,,47.91,,,,10,Aktiebolag,FABRIKSGATAN 13  LGH 1001,74532,ENKÖPING,,SE,,,,,,20250905,,,,active,,,,,,https://www.allabolag.se/200104103858
+SE,200105092837,,47.91,,,,10,Aktiebolag,KVISTVÄGEN 16,27539,SJÖBO,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200105092837
+SE,200106142433,,62.90,,47.91,,10,Aktiebolag,STORGATAN 8  LGH 1202,46330,LILLA EDET,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200106142433
+SE,200106168974,,47.91,,,,10,Aktiebolag,NIBBLESBACKEVÄGEN 9 B LGH 1302,73151,KÖPING,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200106168974
+SE,200107108276,,47.91,,,,10,Aktiebolag,MICKEDALAVÄGEN 1  VÅN 2,30234,HALMSTAD,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200107108276
+SE,200108075698,Scandinavian Gloves,47.91,,46.42,,10,Aktiebolag,BRÅVIKSVÄGEN 73  LGH 1104,60365,NORRKÖPING,,SE,,,,,,20240920,,,,active,,,,,,https://www.allabolag.se/200108075698
+SE,200109142653,Tall Digital,47.91,,73.11,,10,Aktiebolag,AHRENBERGSGATAN 8  LGH 1601,21244,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200109142653
+SE,200111031951,,47.91,,,,10,Aktiebolag,MÅNADSGATAN 17  LGH 1201,41533,GÖTEBORG,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200111031951
+SE,200111190062,,47.91,,,,10,Aktiebolag,S:T PERSGATAN 139 I LGH 1001,60230,NORRKÖPING,,SE,,,,,,20221104,,,,active,,,,,,https://www.allabolag.se/200111190062
+SE,200111212007,,47.91,,,,10,Aktiebolag,BERGENGATAN 49  LGH 1205,16437,KISTA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200111212007
+SE,200112283056,,47.91,,,,10,Aktiebolag,BODARNEVÄGEN 49,82532,IGGESUND,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200112283056
+SE,200201013406,,70.20,,47.91;52.23;96.22,,10,Aktiebolag,FRAMGÅNGEN 214  LGH 0801,41280,GÖTEBORG,,SE,,,,,,20260410,,,,active,,,,,,https://www.allabolag.se/200201013406
+SE,200201182813,,47.91,,,,10,Aktiebolag,BJÖRKBERGSVÄGEN 60  LGH 1003,79360,SILJANSNÄS,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200201182813
+SE,200202232054,,47.91,,,,10,Aktiebolag,BIRGER JARLSGATAN 120 B LGH 1303,11420,STOCKHOLM,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200202232054
+SE,200202236873,,47.91,,,,10,Aktiebolag,RINGVÄGEN 19,23593,VELLINGE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200202236873
+SE,200204038814,,47.91,,,,10,Aktiebolag,ORNÖVÄGEN 14  LGH 1203,13232,SALTSJÖ-BOO,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200204038814
+SE,200204131551,,47.91,,,,10,Aktiebolag,RIBBY ALLÉ 40,13742,VÄSTERHANINGE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200204131551
+SE,200204264899,Royalsmoke,47.91,,,,10,Aktiebolag,SKILLINGSGATAN 25  LGH 1202,50750,BORÅS,,SE,,,,,,20211126,,,,active,,,,,,https://www.allabolag.se/200204264899
+SE,200206044273,,47.91,,,,10,Aktiebolag,MELLANGATAN 18 C LGH 1102,55451,JÖNKÖPING,,SE,,,,,,20220623,,,,active,,,,,,https://www.allabolag.se/200206044273
+SE,200206107609,,46.49,,47.91;85.59;96.99,,10,Aktiebolag,ÄNGGATAN 20 A LGH 1304,70224,ÖREBRO,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200206107609
+SE,200206193898,,47.91,,,,10,Aktiebolag,TÄRNVÄGEN 30  LGH 1108,70285,ÖREBRO,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200206193898
+SE,200207065905,,47.91,,,,10,Aktiebolag,FINLANDSGATAN 20 G LGH 1103,21432,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200207065905
+SE,200207197559,,47.71,,47.91,,10,Aktiebolag,GASVERKSGATAN 13  LGH 1207,21129,MALMÖ,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/200207197559
+SE,200207203811,Giorgio business,47.91,,,,10,Aktiebolag,SVÄRDSLILJEVÄGEN 49,16578,HÄSSELBY,,SE,,,,,,20210326,,,,active,,,,,,https://www.allabolag.se/200207203811
+SE,200301273132,,47.12,,47.91,,10,Aktiebolag,STAMGATAN 54  LGH 1202,12574,ÄLVSJÖ,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200301273132
+SE,200302101357,,47.12,,47.91,,10,Aktiebolag,DROTTNINGGATAN 59,28538,MARKARYD,,SE,,,,,,20250605,,,,active,,,,,,https://www.allabolag.se/200302101357
+SE,200303194294,Prime Consulting Sweden,56.21,,52.26;47.91,,10,Aktiebolag,SKARPSKYTTEVÄGEN 4 A LGH 1202,22642,LUND,,SE,,,,,,20220819,,,,active,,,,,,https://www.allabolag.se/200303194294
+SE,200303237259,,47.91,,,,10,Aktiebolag,RÅDHUSGATAN 38  LGH 1002,83131,ÖSTERSUND,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200303237259
+SE,200304156250,,47.91,,,,10,Aktiebolag,SOCKENVÄGEN 13,18433,ÅKERSBERGA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200304156250
+SE,200305028342,,47.91,,,,10,Aktiebolag,MEMOARGATAN 8  LGH 1103,42240,HISINGS BACKA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200305028342
+SE,200305293474,,63.91,,66.19;47.91;73.11;62.10,,10,Aktiebolag,TJÄRHOVSGATAN 15  LGH 1101,93132,SKELLEFTEÅ,,SE,,,,,,20251017,,,,active,,,,,,https://www.allabolag.se/200305293474
+SE,200306247719,Oma Service,47.91,,,,10,Aktiebolag,EKSÄTRAVÄGEN 475  LGH 1103,12738,SKÄRHOLMEN,,SE,,,,,,20240628,,,,active,,,,,,https://www.allabolag.se/200306247719
+SE,200307097832,,47.91,,,,10,Aktiebolag,HÄGERVÄGEN 52  LGH 1002,12239,ENSKEDE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200307097832
+SE,200307102632,,47.91,,,,10,Aktiebolag,BLÅBANDSVÄGEN 13 A,23841,OXIE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200307102632
+SE,200309131837,,47.91,,,,10,Aktiebolag,VIVSTAVARVSVÄGEN 165 B LGH 1101,12243,ENSKEDE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200309131837
+SE,200309251403,,73.11,,47.91,,10,Aktiebolag,KUNGSGATAN 46 A LGH 1601,63217,ESKILSTUNA,,SE,,,,,,20220429,,,,active,,,,,,https://www.allabolag.se/200309251403
+SE,200311151153,,47.91,,,,10,Aktiebolag,VON KRAEMERS ALLÉ 31  LGH 1301,75237,UPPSALA,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200311151153
+SE,200312245285,,47.91,,,,10,Aktiebolag,ERIKSBORGSGATAN 7  LGH 1216,72218,VÄSTERÅS,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/200312245285
+SE,200401017751,Obaid Ecom,47.91,,,,10,Aktiebolag,DUKATGATAN 43,21233,MALMÖ,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200401017751
+SE,200401037213,,47.91,,,,10,Aktiebolag,OLUFF NILSSONS VÄG 18  LGH 2205,43336,PARTILLE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200401037213
+SE,200401129390,,47.91,,,,10,Aktiebolag,VALLONVÄGEN 8 C LGH 1002,64751,ÅKERS STYCKEBRUK,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200401129390
+SE,200401292578,,47.91,,,,10,Aktiebolag,LOGPORTSVÄGEN 47 D,72482,VÄSTERÅS,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200401292578
+SE,200403038102,,47.91,,,,10,Aktiebolag,NYHEMSGATAN 17 A LGH 1202,30249,HALMSTAD,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200403038102
+SE,200403074776,,47.91,,,,10,Aktiebolag,STRÖMSLUNDSGATAN 41  LGH 1102,46157,TROLLHÄTTAN,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200403074776
+SE,200405101478,,47.91,,,,10,Aktiebolag,SANDMARKSGATAN 18 A LGH 1103,46237,VÄNERSBORG,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200405101478
+SE,200407159458,,47.91,,,,10,Aktiebolag,DRAGONVÄGEN 7  LGH 1202,19470,UPPLANDS VÄSBY,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200407159458
+SE,200410025118,,95.10,,47.91;62.20,,10,Aktiebolag,RÖNTGENVÄGEN 5  LGH 1913,14152,HUDDINGE,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200410025118
+SE,200410036016,Crasb,47.91,,,,10,Aktiebolag,SLÄGGBACKEN 1  LGH 1303,17153,SOLNA,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200410036016
+SE,200411143225,,47.91,,,,10,Aktiebolag,ÖLSTAVÄGEN 119,17998,FÄRENTUNA,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/200411143225
+SE,200411272453,,47.91,,,,10,Aktiebolag,EBBA BÅÅTS TORG 21  LGH 1504,14151,HUDDINGE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200411272453
+SE,200501091839,,47.91,,,,10,Aktiebolag,RACKARBERGSGATAN 48  LGH 1210,75232,UPPSALA,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200501091839
+SE,200502120132,GAMEZoPLAY collectibles,47.91,,,,10,Aktiebolag,LOTSGATAN 3,76141,NORRTÄLJE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200502120132
+SE,200502279698,,47.91,,,,10,Aktiebolag,LINDÄNGSPLAN 12  LGH 1127,21574,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200502279698
+SE,200503160095,,47.91,,,,10,Aktiebolag,SIGNALHORNSGATAN 34  LGH 1108,65634,KARLSTAD,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/200503160095
+SE,200503302713,,47.91,,,,10,Aktiebolag,VATTENVERKSGATAN 6 E LGH 1003,57141,NÄSSJÖ,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/200503302713
+SE,200504051939,,47.11,,47.12;47.79;47.91,,10,Aktiebolag,SOCKERBRUKSGATAN 3 A,15259,SÖDERTÄLJE,,SE,,,,,,20240726,,,,active,,,,,,https://www.allabolag.se/200504051939
+SE,200504090101,,47.91,,,,10,Aktiebolag,DRAGONGATAN 14 A,97443,LULEÅ,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/200504090101
+SE,200504143835,,47.91,,,,10,Aktiebolag,HAGALUNDSGATAN 37  LGH 1201,16966,SOLNA,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200504143835
+SE,200504294703,,47.91,,,,10,Aktiebolag,FRÖSÄTRABACKEN 30  LGH 1002,12736,SKÄRHOLMEN,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200504294703
+SE,200505136408,,47.91,,,,10,Aktiebolag,FJÄRILSTIGEN 37,14442,RÖNNINGE,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200505136408
+SE,200506223965,,47.91,,,,10,Aktiebolag,BIRKAVÄGEN 14,18255,DJURSHOLM,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/200506223965
+SE,200511116451,,47.91,,,,10,Aktiebolag,GRUBBEDALSVÄGEN 15,93261,LÖVÅNGER,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/200511116451
+SE,200512202912,,47.91,,,,10,Aktiebolag,VON ROSENS VÄG 68  LGH 1303,21368,MALMÖ,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200512202912
+SE,200601212244,,47.91,,,,10,Aktiebolag,TELIVÄGEN 7  LGH 1102,14942,NYNÄSHAMN,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/200601212244
+SE,200602170540,,47.91,,,,10,Aktiebolag,STORA NYGATAN 4 C LGH 1002,45132,UDDEVALLA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200602170540
+SE,200604199679,,47.91,,,,10,Aktiebolag,LUNDAGATAN 65  LGH 1103,11728,STOCKHOLM,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200604199679
+SE,200605142637,,47.91,,,,10,Aktiebolag,BRUKSGATAN 21 A LGH 1105,63220,ESKILSTUNA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200605142637
+SE,200606202414,,47.91,,,,10,Aktiebolag,HELJEREDS BYVÄG 14,42836,KÅLLERED,,SE,,,,,,20260116,,,,active,,,,,,https://www.allabolag.se/200606202414
+SE,200606258762,,47.91,,,,10,Aktiebolag,KAVLEVÄGEN 34,14159,HUDDINGE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200606258762
+SE,200607172194,,47.91,,,,10,Aktiebolag,BALINGSNÄSVÄGEN 13,14134,HUDDINGE,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200607172194
+SE,200608095758,,47.91,,,,10,Aktiebolag,STIGHULTSGATAN 14 D,63347,ESKILSTUNA,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200608095758
+SE,200609054994,,47.91,,,,10,Aktiebolag,TREABACKSVÄGEN 25,66143,SÄFFLE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200609054994
+SE,200609283536,,47.91,,,,10,Aktiebolag,ROSBERGS VÄG 8,29193,ÖNNESTAD,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200609283536
+SE,200610220089,,46.49,,47.91;73.11;82.30,,10,Aktiebolag,ÖSTGÖTAGATAN 17 A LGH 1101,11625,STOCKHOLM,,SE,,,,,,20260102,,,,active,,,,,,https://www.allabolag.se/200610220089
+SE,200611017070,,47.91,,,,10,Aktiebolag,HÄLJERÖD 540,44296,KODE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200611017070
+SE,200612275271,,47.91,,,,10,Aktiebolag,PRIORSGATAN 13,21617,LIMHAMN,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200612275271
+SE,200702088790,,47.91,,,,10,Aktiebolag,APOTEKAREGATAN 2 E LGH 1104,58227,LINKÖPING,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200702088790
+SE,200702288333,,47.91,,,,10,Aktiebolag,SANKT GÖRANSGATAN 147 A LGH 1905,11217,STOCKHOLM,,SE,,,,,,20260402,,,,active,,,,,,https://www.allabolag.se/200702288333
+SE,200703033894,,47.91,,,,10,Aktiebolag,HAGTORPSVÄGEN 13,63509,ESKILSTUNA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200703033894
+SE,200703186791,,47.91,,,,10,Aktiebolag,GROPENS GÅRD 35  LGH 1201,42437,ANGERED,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200703186791
+SE,200706028834,,47.91,,,,10,Aktiebolag,MYCKELBY 134,77697,DALA-HUSBY,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200706028834
+SE,200706057791,,47.91,,,,10,Aktiebolag,STORGATAN 32 A LGH 1602,15136,SÖDERTÄLJE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200706057791
+SE,200706096674,,47.91,,,,10,Aktiebolag,DAMMTORPSGATAN 5,44157,ALINGSÅS,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200706096674
+SE,200706102357,,47.91,,,,10,Aktiebolag,SLÄNDSTIGEN 8,14440,RÖNNINGE,,SE,,,,,,20260227,,,,active,,,,,,https://www.allabolag.se/200706102357
+SE,200706120532,,47.91,,73.11;47.71,,10,Aktiebolag,BERGVIKSVÄGEN 14,17890,EKERÖ,,SE,,,,,,20260123,,,,active,,,,,,https://www.allabolag.se/200706120532
+SE,200706277357,,47.91,,,,10,Aktiebolag,SKATTEGÅRDEN 86 A,58648,LINKÖPING,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200706277357
+SE,200707222212,,47.91,,,,10,Aktiebolag,ÄRLAVÄGEN 32,63369,SKOGSTORP,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200707222212
+SE,200708067319,,47.91,,,,10,Aktiebolag,GÖKROPSVÄGEN 7 E,90651,UMEÅ,,SE,,,,,,20260313,,,,active,,,,,,https://www.allabolag.se/200708067319
+SE,200708115373,,62.10,,47.91,,10,Aktiebolag,KATARINA JAGELLONIKAS VÄG 18,19331,SIGTUNA,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200708115373
+SE,200709164800,,47.91,,,,10,Aktiebolag,FRÖSÄTRABACKEN 30  LGH 1002,12736,SKÄRHOLMEN,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200709164800
+SE,200711232918,,47.91,,74.20,,10,Aktiebolag,SVALEBOGATAN 42,41475,GÖTEBORG,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200711232918
+SE,200712140391,,47.91,,,,10,Aktiebolag,SMÅLANDSGATAN 2  LGH 1103,33132,VÄRNAMO,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/200712140391
+SE,200801093287,,47.91,,,,10,Aktiebolag,NANSENGATAN 13 G LGH 1101,72223,VÄSTERÅS,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/200801093287
+SE,200801123936,,47.91,,,,10,Aktiebolag,KVARNVÄGEN 3,45832,FÄRGELANDA,,SE,,,,,,20260306,,,,active,,,,,,https://www.allabolag.se/200801123936
+SE,200801156712,,47.91,,73.11,,10,Aktiebolag,SOTHOLMSVÄGEN 30,12248,ENSKEDE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200801156712
+SE,200802083899,,47.91,,,,10,Aktiebolag,TUSSMÖTEVÄGEN 134 A LGH 1104,12264,ENSKEDE,,SE,,,,,,20260220,,,,active,,,,,,https://www.allabolag.se/200802083899
+SE,200802100156,,47.91,,,,10,Aktiebolag,ASPGÅRDEN 61  LGH 1201,42439,ANGERED,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200802100156
+SE,200802261230,,47.91,,,,10,Aktiebolag,KAJAKVÄGEN 24,29637,ÅHUS,,SE,,,,,,20260327,,,,active,,,,,,https://www.allabolag.se/200802261230
+SE,200809075054,,47.91,,,,10,Aktiebolag,STENBOCKENS VÄG 13,17565,JÄRFÄLLA,,SE,,,,,,20260320,,,,active,,,,,,https://www.allabolag.se/200809075054

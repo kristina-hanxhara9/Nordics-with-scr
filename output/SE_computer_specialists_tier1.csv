@@ -1,0 +1,7 @@
+country,reg_no,name,nace_primary,nace_primary_desc,nace_secondary,nace_secondary_desc,legal_form,legal_form_desc,address,postcode,city,municipality,country_code,website,email,phone,employees,share_capital,registration_date,foundation_date,dissolution_date,last_annual_accounts,status,status_detail,vat_registered,in_bankruptcy,under_liquidation,activity_description,source_url
+SE,195504280271,"Wesths konst, ramar och antikviteter",47.55,,47.79;47.91;46.49;74.99,,10,Aktiebolag,WERGELANDSGATAN 11  LGH 1201,16848,BROMMA,,SE,,,,,,19970312,,,,active,,,,,,https://www.allabolag.se/195504280271
+SE,197310159343,Qvalité,47.69,,90.12;47.91;73.11,,10,Aktiebolag,SANDÅSVÄGEN 11,26362,VIKEN,,SE,,,,,,20090820,,,,active,,,,,,https://www.allabolag.se/197310159343
+SE,198608254861,Lind Arkitektur & gestaltning,71.11,,47.78;32.99;81.30;47.91,,10,Aktiebolag,RÅDA PORTAR 103,43532,MÖLNLYCKE,,SE,,,,,,20260130,,,,active,,,,,,https://www.allabolag.se/198608254861
+SE,199105032727,BigLittleMiracles,47.91,,,,10,Aktiebolag,NÄRTUNAVÄGEN 93,76294,RIMBO,,SE,,,,,,20230908,,,,active,,,,,,https://www.allabolag.se/199105032727
+SE,199704132555,TPCSWE,47.91,,,,10,Aktiebolag,SANDSPÅRET 7  LGH 1101,42431,ANGERED,,SE,,,,,,20260214,,,,active,,,,,,https://www.allabolag.se/199704132555
+SE,200109142653,Tall Digital,47.91,,73.11,,10,Aktiebolag,AHRENBERGSGATAN 8  LGH 1601,21244,MALMÖ,,SE,,,,,,20260206,,,,active,,,,,,https://www.allabolag.se/200109142653

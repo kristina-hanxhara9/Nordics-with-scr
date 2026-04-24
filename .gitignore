@@ -4,7 +4,14 @@ __pycache__/
 .venv/
 venv/
 .env
-output/
+# Track CSV outputs + the combined xlsx so laptops can share scraped
+# results without re-running every country. Anything else under output/
+# (logs, temp files) stays ignored.
+output/*
+!output/*.csv
+!output/*.xlsx
+
+# Never commit source bulk files (huge) or the Datafordeler CVR cache.
 data/
 data/cvr/
 .DS_Store
