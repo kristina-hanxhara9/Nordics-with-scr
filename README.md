@@ -37,10 +37,19 @@ pip install -r requirements.txt
 
 cp .env.example .env                # then edit .env
 
-./run_all.sh                        # scrapes all 4 countries + combines
+./run_all.sh                        # macOS / Linux / Git Bash
+
+# Windows (PowerShell):
+.\run_all.ps1
+# or just double-click run_all.bat in Explorer
 ```
 
 Open `output/nordics_combined.xlsx`.
+
+> **Windows note:** `.sh` scripts don't run in CMD or PowerShell. Use
+> `run_all.ps1` or `run_all.bat`, or open "Git Bash" from the repo folder
+> and run `./run_all.sh`. If PowerShell says "running scripts is disabled
+> on this system", run once: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
 
 ## One-time setup
 
