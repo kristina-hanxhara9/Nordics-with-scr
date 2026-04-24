@@ -6,5 +6,6 @@ venv/
 .env
 output/
 data/
+data/cvr/
 .DS_Store
 *.log

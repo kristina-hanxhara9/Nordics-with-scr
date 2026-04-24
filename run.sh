@@ -16,32 +16,54 @@ SEG_ARGS=()
 if [ $# -gt 0 ]; then
     SEG_ARGS=(--segment "$1")
 fi
-
 mkdir -p output data
 
-se_ok=true
-for f in data/scb_bulkfil.txt data/bolagsverket_bulkfil.txt; do
-    if [ ! -f "$f" ]; then
-        echo "WARNING: $f not found — Sweden will be skipped."
-        echo "         Download from: https://bolagsverket.se/apierochoppnadata/nedladdningsbarafiler.2517.html"
-        se_ok=false
-    fi
+# Find Sweden bulk files. SCB's portal names them with a timestamp suffix
+# (scb_bulkfil_JE_<date>_<id>.txt); Bolagsverket's file is just bolagsverket_bulkfil.txt.
+SE_FILES=()
+shopt -s nullglob
+for f in data/bolagsverket_bulkfil*.txt data/scb_bulkfil*.txt; do
+    SE_FILES+=("$f")
 done
+shopt -u nullglob
+
+se_ok=true
+if [ ${#SE_FILES[@]} -eq 0 ]; then
+    echo "WARNING: no data/{bolagsverket,scb}_bulkfil*.txt found — Sweden will be skipped."
+    echo "         Download from: https://bolagsverket.se/apierochoppnadata/nedladdningsbarafiler.2517.html"
+    se_ok=false
+else
+    echo "Sweden bulk files detected:"
+    printf '         %s\n' "${SE_FILES[@]}"
+fi
+
+run_country() {
+    local country="$1"
+    local -a extra=()
+    if [ "$country" = "SE" ] && [ ${#SE_FILES[@]} -gt 0 ]; then
+        extra=(--sweden-files "${SE_FILES[@]}")
+    fi
+    if [ ${#SEG_ARGS[@]} -eq 0 ] && [ ${#extra[@]} -eq 0 ]; then
+        python -m src.main --country "$country" || true
+    elif [ ${#SEG_ARGS[@]} -eq 0 ]; then
+        python -m src.main --country "$country" "${extra[@]}" || true
+    elif [ ${#extra[@]} -eq 0 ]; then
+        python -m src.main --country "$country" "${SEG_ARGS[@]}" || true
+    else
+        python -m src.main --country "$country" "${SEG_ARGS[@]}" "${extra[@]}" || true
+    fi
+}
 
 echo "=== Norway ==="
-python -m src.main --country NO "${SEG_ARGS[@]}" || true
+run_country NO
 echo "=== Finland ==="
-python -m src.main --country FI "${SEG_ARGS[@]}" || true
+run_country FI
 if [ "$se_ok" = true ]; then
     echo "=== Sweden ==="
-    python -m src.main --country SE "${SEG_ARGS[@]}" || true
+    run_country SE
 fi
-if [ -n "${CVR_USER:-}" ] && [ -n "${CVR_PASS:-}" ]; then
-    echo "=== Denmark ==="
-    python -m src.main --country DK "${SEG_ARGS[@]}" || true
-else
-    echo "DK skipped — CVR_USER / CVR_PASS not set in .env."
-fi
+echo "=== Denmark ==="
+run_country DK
 
 echo
 echo "=== Output ==="

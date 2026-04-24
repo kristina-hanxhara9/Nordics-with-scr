@@ -1,36 +1,41 @@
 segments:
   it_mail_order:
-    primary_nace: ["46.51", "46.52", "47.91"]
-    secondary_nace: ["47.41"]
+    # 47.40 = Norway's rolled-up retail-ICT code (covers EU 47.41/47.42/47.43).
+    primary_nace: ["46.51", "46.52", "47.91", "47.41", "47.40"]
+    secondary_nace: ["47.42", "47.43"]
     keywords:
-      "DK": [IT, Data, Computer, Hardware, Software, Netværk, Systemer, Tech, Supply, Distribution, Løsninger]
-      "SE": [IT, Data, Datorer, Hårdvara, Mjukvara, Nätverk, System, Tech, Supply, Distribution, Lösningar]
-      "NO": [IT, Data, Maskinvare, Programvare, Nettverk, System, Tech, Supply, Distribusjon, Løsninger]
-      "FI": [IT, Tieto, Laitteisto, Ohjelmisto, Verkko, Teknologia, Järjestelmä, Jakelu, Ratkaisut, Tarvikkeet]
+      "DK": [IT, Data, Computer, Hardware, Software, Netværk, Systemer, Tech, Supply, Distribution, Løsninger, Webshop, Onlineshop, Nethandel, Atea, Dustin, Proshop, Komplett, BilligIT, Coolshop, NetOnNet, Pixmania, CDON, SaxoTech, Edora, Scedis, ITcenter, Eurocom, Inter-Data]
+      "SE": [IT, Data, Datorer, Hårdvara, Mjukvara, Nätverk, System, Tech, Supply, Distribution, Lösningar, Webshop, Onlineshop, Näthandel, Nätbutik]
+      "NO": [IT, Data, Maskinvare, Programvare, Nettverk, System, Tech, Supply, Distribusjon, Løsninger, Nettbutikk, Nettshop, Nettsalg, Netthandel, Webshop]
+      "FI": [IT, Tieto, Laitteisto, Ohjelmisto, Verkko, Teknologia, Järjestelmä, Jakelu, Ratkaisut, Tarvikkeet, Verkkokauppa, Nettikauppa]
 
   opticians:
     primary_nace: ["47.78"]
     secondary_nace: ["47.74", "86.90"]
     keywords:
-      "DK": [Optik, Optiker, Brille, Brilleriet, Brillehuset, Syn, Øjenoptik, Synscenter, Linse, Optometri]
+      "DK": [Optik, Optiker, Brille, Brilleriet, Brillehuset, Syn, Øjenoptik, Synscenter, Linse, Optometri, "Louis Nielsen", Synoptik, "Profil Optik", Thiele, Smarteyes, Synsam, "Nyt Syn", Nordenbros, Øjenlæge, Linsmagasinet, Nielsen, Brilleland, Brillepartner, Hjemoptik, Optometrist]
       "SE": [Optik, Optiker, Glasögon, Glasögonhuset, Syn, Synoptik, Linsvård, Ögon, Linser, Optometri]
       "NO": [Optikk, Optiker, Briller, Brilleland, Syn, Synsam, Linser, Øye, Øyeoptikk, Optometri]
       "FI": [Optikko, Silmä, Silmälasit, Linssit, Näkö, Optikkoliike, Silmäoptikko, Silmälasikeskus]
 
   computer_specialists:
-    primary_nace: ["47.41"]
-    secondary_nace: ["47.42", "95.11", "47.91"]
+    # Norway uses 47.40 (not 47.41); include 95.11/95.12 (Norway rolls these to 95.10).
+    primary_nace: ["47.41", "47.40"]
+    secondary_nace: ["47.42", "95.11", "95.12", "95.10", "47.91", "46.51"]
     keywords:
-      "DK": [Computer, PC, Elektronik, Dataland, Computershoppen, Tech, Digital, Hardware, Gamer, Computercenter]
-      "SE": [Dator, PC, Elektronikhuset, Datashop, Teknik, Digital, Hårdvara, Gamer, Datorcenter, Datateknik]
-      "NO": [Datamaskin, PC, Datahuset, Teknikk, Elektronikk, Digital, Hardware, Gamer, Datasenter, Datateknikk]
-      "FI": [Tietokone, PC, Elektroniikka, Tekniikka, Digital, Laitteisto, Gamer, Tietokonekeskus]
+      "DK": [Computer, PC, Elektronik, Dataland, Computershoppen, Tech, Digital, Hardware, Gamer, Computercenter, IT-butik, Datahuset, Data, Datashop, Proshop, Computersalg, Komplett, Humac, NetOnNet, Foxway, Elgiganten, Bilka, Power, "F-Group", "Only Computers", Retailone, "Happy Gamer", Mobilecomputer, Apple, Mac, "Digital Eksperten", "Dansk Netbutik", Skandinavisk]
+      "SE": [Dator, PC, Elektronikhuset, Datashop, Teknik, Digital, Hårdvara, Gamer, Datorcenter, Datateknik, Data, IT, IT-butik, Computer]
+      "NO": [Datamaskin, PC, Datahuset, Teknikk, Elektronikk, Digital, Hardware, Gamer, Datasenter, Datateknikk, Data, IT, IT-butikk, Computer, Mac, Apple]
+      "FI": [Tietokone, PC, Elektroniikka, Tekniikka, Digital, Laitteisto, Gamer, Tietokonekeskus, Data, IT, Tieto, Digi]
 
   kitchen_specialists:
-    primary_nace: ["47.59"]
-    secondary_nace: ["31.02", "43.32", "47.54"]
+    # Many Nordic "kitchen" retailers are classed under furniture retail / hardware
+    # retail / joinery install rather than the EU 47.59 bucket (which Norway doesn't
+    # even use). Broaden primary to catch the actual codes in use.
+    primary_nace: ["47.59", "47.53", "47.52", "31.02", "31.00"]
+    secondary_nace: ["43.32", "47.54", "47.51", "47.19"]
     keywords:
-      "DK": [Køkken, Køkkenspecialisten, Køkkenhuset, Køkkencentret, Interiør, "Bad & Køkken", Køkkendesign, Køkkenland, Køkkenstudio]
-      "SE": [Kök, Köksproffs, Köksspecialisten, Kökshuset, Inredning, "Bad & Kök", Köksentré, Köksdesign, Köksland, Köksstudio]
-      "NO": [Kjøkken, Kjøkkenspesialisten, Kjøkkenhuset, Interiør, "Bad & Kjøkken", Kjøkkendesign, Kjøkkensenteret, Kjøkkenstudio]
-      "FI": [Keittiö, Keittiömaailma, Keittiöspecialisti, Sisustus, Koti, Keittiösuunnittelu, Keittiökeskus, Keittiöstudio]
+      "DK": [Køkken, Køkkenspecialisten, Køkkenhuset, Køkkencentret, Interiør, "Bad & Køkken", Køkkendesign, Køkkenland, Køkkenstudio, Bolig, Invita, Kvik, HTH, Svane, JKE, Aubo, Nettoline, Tvis, Unoform, Multiform, Designa, Modulia, Epoq, "Vordingborg Køkken", "Svane Køkkenet", "Uno Form", "Nicolaj Bo", "Garde Hvalsøe", Hansen, Køkkenfabrikken, "Bruno Sørensen", Drømmekøkken]
+      "SE": [Kök, Köksproffs, Köksspecialisten, Kökshuset, Inredning, "Bad & Kök", Köksentré, Köksdesign, Köksland, Köksstudio, Vedum, Marbodal, HTH, Ballingslöv, Kvik]
+      "NO": [Kjøkken, Kjøkkenspesialisten, Kjøkkenhuset, Innredning, Interiør, "Bad & Kjøkken", Kjøkkendesign, Kjøkkensenteret, Kjøkkenstudio, Sigdal, HTH, Invita, Drømmekjøkkenet, Strai, Norema]
+      "FI": [Keittiö, Keittiömaailma, Keittiöspecialisti, Sisustus, Koti, Keittiösuunnittelu, Keittiökeskus, Keittiöstudio, Puustelli, Topi, Domus, Petra]

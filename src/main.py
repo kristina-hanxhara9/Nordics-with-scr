@@ -2,11 +2,14 @@ from __future__ import annotations
 
 import argparse
 import logging
+import os
 import sys
 from pathlib import Path
 
 import yaml
 from dotenv import load_dotenv
+
+log = logging.getLogger(__name__)
 
 from .filters import classify
 from .models import Company, Tier
@@ -19,10 +22,18 @@ from .writers import write_csv
 COUNTRIES = ["DK", "SE", "NO", "FI"]
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config" / "segments.yaml"
-DEFAULT_SE_FILES = [
-    ROOT / "data" / "scb_bulkfil.txt",
-    ROOT / "data" / "bolagsverket_bulkfil.txt",
-]
+
+
+def _default_sweden_files() -> list[Path]:
+    """Glob data/ for SCB + Bolagsverket bulk files (names include timestamps)."""
+    data_dir = ROOT / "data"
+    found: list[Path] = []
+    for pattern in ("scb_bulkfil*.txt", "bolagsverket_bulkfil*.txt"):
+        found.extend(sorted(data_dir.glob(pattern)))
+    return found or [data_dir / "scb_bulkfil.txt", data_dir / "bolagsverket_bulkfil.txt"]
+
+
+DEFAULT_SE_FILES = _default_sweden_files()
 
 
 def load_config() -> dict:
@@ -30,7 +41,8 @@ def load_config() -> dict:
         return yaml.safe_load(f)
 
 
-def build_source(country: str, sweden_files: list[Path]) -> Source:
+def build_source(country: str, sweden_files: list[Path],
+                 seg_cfg: dict | None = None) -> Source:
     if country == "NO":
         return NorwaySource()
     if country == "FI":
@@ -45,8 +57,25 @@ def build_source(country: str, sweden_files: list[Path]) -> Source:
             )
         return SwedenSource(existing)
     if country == "DK":
-        from .sources.denmark_cvr import DenmarkSource
-        return DenmarkSource()
+        # Prefer Datafordeler FileDownloads when API-key creds are present (full
+        # coverage via bulk files); otherwise fall back to cvrapi.dk keyword
+        # probing (limited; has a daily quota).
+        df_user = os.environ.get("DK_DATAFORDELER_USER", "").strip()
+        df_key = os.environ.get("DK_DATAFORDELER_API_KEY", "").strip()
+        if df_user and df_key:
+            from .sources.denmark_datafordeler import DenmarkDatafordelerSource
+            return DenmarkDatafordelerSource(
+                username=df_user,
+                api_key=df_key,
+                cache_dir=ROOT / "data" / "cvr",
+            )
+        from .sources.denmark_cvrapi import DenmarkCvrApiSource
+        keywords = ((seg_cfg or {}).get("keywords", {}) or {}).get("DK", []) or []
+        if not keywords:
+            raise RuntimeError("DK source needs 'keywords.DK' in segment config")
+        log.warning("DK: using cvrapi.dk fallback (set DK_DATAFORDELER_* in .env "
+                    "for full-coverage Datafordeler source).")
+        return DenmarkCvrApiSource(keywords)
     raise ValueError(f"Unknown country: {country}")
 
 
@@ -55,7 +84,7 @@ def run_one(country: str, segment: str, seg_cfg: dict, out_dir: Path,
     log = logging.getLogger("main")
     log.info("=== %s / %s ===", country, segment)
     try:
-        source = build_source(country, sweden_files)
+        source = build_source(country, sweden_files, seg_cfg)
     except (RuntimeError, FileNotFoundError) as e:
         log.error("Skipping %s: %s", country, e)
         return
@@ -66,14 +95,20 @@ def run_one(country: str, segment: str, seg_cfg: dict, out_dir: Path,
     tier1: list[Company] = []
     tier2: list[Company] = []
     total = 0
-    for company in source.fetch(nace_codes):
-        total += 1
-        tier = classify(company, seg_cfg, country)
-        if tier is Tier.ONE:
-            tier1.append(company)
-            tier2.append(company)
-        elif tier is Tier.TWO:
-            tier2.append(company)
+    try:
+        for company in source.fetch(nace_codes):
+            total += 1
+            tier = classify(company, seg_cfg, country)
+            if tier is Tier.ONE:
+                tier1.append(company)
+                tier2.append(company)
+            elif tier is Tier.TWO:
+                tier2.append(company)
+    except Exception as e:
+        # Bail without writing — preserves any previously-written CSVs rather
+        # than overwriting good data with a zero-row file.
+        log.error("%s/%s aborted: %s", country, segment, e)
+        return
 
     write_csv(out_dir / f"{country}_{segment}_tier1.csv", tier1)
     write_csv(out_dir / f"{country}_{segment}_tier2.csv", tier2)

@@ -16,7 +16,10 @@ def _nace_matches(company_codes: list[str], target_codes: list[str]) -> bool:
 def classify(company: Company, segment_cfg: dict, country: str) -> Tier | None:
     """Classify a company into Tier 1, Tier 2, or None for the given segment.
 
-    Tier 1: primary NACE in segment.primary_nace AND name matches a keyword.
+    Tier 1: any NACE in primary∪secondary AND name matches a keyword.
+            (Strict primary-only matching empties out tier1 in countries where
+            national NACE variants don't line up with EU 4-digit codes — e.g.
+            Norway rolls 47.41/47.42 into 47.400, so primary-only never fires.)
     Tier 2: any NACE in primary∪secondary OR name matches a keyword.
     Tier 1 rows are also Tier 2 rows (callers write both files).
     """
@@ -24,11 +27,10 @@ def classify(company: Company, segment_cfg: dict, country: str) -> Tier | None:
     secondary = segment_cfg.get("secondary_nace", []) or []
     keywords = (segment_cfg.get("keywords", {}) or {}).get(country, []) or []
 
-    primary_hit = company.nace_primary in set(primary) if company.nace_primary else False
     any_nace_hit = _nace_matches(company.all_nace(), primary + secondary)
     kw_hit = _name_matches(company.name, keywords) if keywords else False
 
-    if primary_hit and kw_hit:
+    if any_nace_hit and kw_hit:
         return Tier.ONE
     if any_nace_hit or kw_hit:
         return Tier.TWO

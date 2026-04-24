@@ -42,6 +42,8 @@ _COL_MAP: dict[str, str] = {
     "juridiskform": "legal_form",
     "organisationsform": "legal_form",
     "bolagsform": "legal_form",
+    "jurform": "legal_form",
+    "mjurform": "legal_form",
     # primary SNI
     "ng1": "ng1",
     "sni": "ng1",
@@ -65,13 +67,89 @@ _COL_MAP: dict[str, str] = {
     "postnummer": "postcode",
     "postort": "city",
     "ort": "city",
+    # municipality / county
+    "kommun": "municipality",
+    "kommunnamn": "municipality",
+    "lan": "county",
+    "län": "county",
     # status / dates
     "status": "status",
+    "ftgstat": "status",
+    "jestat": "status",
+    "mftgstat": "status",
+    "mjestat": "status",
     "avregistreringsdatum": "deregistration_date",
+    "avregistreringsorsak": "dissolution_reason",
+    "pagandeavvecklingsellerromstruktureringsforfarande": "under_liquidation",
     "registreringsdatum": "registration_date",
+    "regdatktid": "registration_date",
+    "mregdatktid": "registration_date",
+    # c/o line
+    "coadress": "co_address",
+    "mcoadress": "co_address",
+    # extra facts
+    "antalanstallda": "employees",
+    "antal_anstallda": "employees",
+    "aktiekapital": "share_capital",
+    "registreradmoms": "vat_registered",
+    "momsregistrerad": "vat_registered",
+    # optional contacts (rare in public SE bulk, pulled if present)
+    "epost": "email",
+    "e-post": "email",
+    "telefon": "phone",
+    "hemsida": "website",
+    "webbplats": "website",
 }
 
 SNI_COLS = ["ng1", "ng2", "ng3", "ng4", "ng5"]
+
+# SCB JurForm numeric code -> Swedish legal form name.
+# Reference: SCB standard "Juridisk form".
+LEGAL_FORM_SE = {
+    "10": "Aktiebolag",
+    "11": "Publikt aktiebolag",
+    "21": "Kommanditbolag",
+    "31": "Handelsbolag",
+    "41": "Enskild näringsidkare",
+    "49": "Övrigt enskilt företag",
+    "51": "Ekonomisk förening",
+    "53": "Bostadsrättsförening",
+    "54": "Kooperativ hyresrättsförening",
+    "55": "Sambruksförening",
+    "61": "Ideell förening",
+    "62": "Stiftelse, fond",
+    "63": "Registrerat trossamfund",
+    "71": "Statlig myndighet",
+    "72": "Kommunal enhet",
+    "81": "Offentligt företag",
+    "82": "Annan juridisk form",
+    "91": "Offentlig korporation och anstalt",
+    "92": "Offentlig förvaltning",
+    "93": "Hypoteksförening",
+}
+
+# Bolagsverket organisationsform (suffix "-ORGFO" code) -> readable name.
+LEGAL_FORM_BOLAGSVERKET = {
+    "AB-ORGFO": "Aktiebolag",
+    "BFL-ORGFO": "Bostadsförening",
+    "BRF-ORGFO": "Bostadsrättsförening",
+    "EK-ORGFO": "Ekonomisk förening",
+    "FL-ORGFO": "Förening",
+    "HB-ORGFO": "Handelsbolag",
+    "I-ORGFO": "Ideell förening",
+    "KB-ORGFO": "Kommanditbolag",
+    "S-ORGFO": "Stiftelse",
+    "SB-ORGFO": "Samfällighetsförening",
+    "TSF-ORGFO": "Trossamfund",
+}
+
+# SCB FtgStat / JEStat numeric code -> readable label.
+STATUS_CODE_SE = {
+    "0": "inactive",
+    "1": "active",
+    "2": "dormant",
+    "3": "dissolved",
+}
 
 
 def _strip_bom(s: str) -> str:
@@ -198,13 +276,17 @@ def _load_by_orgnr(path: Path, orgnrs: set[str]) -> pd.DataFrame:
     header_line: str | None = None
     matching: list[str] = []
     total = 0
+    # Extract 10-digit runs per line and set-intersect — O(lines) rather than
+    # O(lines × |orgnrs|) substring scan, which crawls at 10k+ orgnrs.
+    orgnr_pat = re.compile(r"\d{10}")
     with open(path, encoding=enc, errors="replace") as fh:
         for i, line in enumerate(fh):
             total = i
             if i == 0:
                 header_line = line
                 continue
-            if any(o in line for o in orgnrs):
+            hits = orgnr_pat.findall(line)
+            if hits and any(h in orgnrs for h in hits):
                 matching.append(line)
     log.info("  %s: scanned %d lines, %d orgnr candidates", path.name, total, len(matching))
     if not header_line:
@@ -353,19 +435,51 @@ def _to_company(row: pd.Series, col_map: dict[str, str]) -> Company | None:
     if dereg:
         status = "dissolved"
     elif status_raw:
-        status = status_raw
+        status = STATUS_CODE_SE.get(status_raw.strip(), status_raw)
     else:
         status = "active"
+
+    legal_form_raw = _g(row, col_map, "legal_form")
+    if legal_form_raw:
+        key = legal_form_raw.strip()
+        legal_form_desc = (LEGAL_FORM_SE.get(key)
+                           or LEGAL_FORM_BOLAGSVERKET.get(key.upper()))
+    else:
+        legal_form_desc = None
+
+    municipality = _g(row, col_map, "municipality")
+    county = _g(row, col_map, "county")
+    dissolution_reason = _g(row, col_map, "dissolution_reason")
+    detail_parts = [
+        dissolution_reason,
+        county,
+        f"status_code={status_raw}" if status_raw and STATUS_CODE_SE.get(status_raw.strip()) is None else None,
+    ]
+    status_detail = "; ".join([x for x in detail_parts if x]) or None
+
     return Company(
         country="SE",
         reg_no=reg_no_digits,
         name=_g(row, col_map, "name") or "",
         nace_primary=primary,
         nace_secondary=secondary,
+        legal_form=legal_form_raw,
+        legal_form_desc=legal_form_desc,
         address=_g(row, col_map, "address"),
         postcode=_g(row, col_map, "postcode"),
         city=_g(row, col_map, "city"),
-        website=None,
+        municipality=municipality,
+        country_code="SE",
+        website=_g(row, col_map, "website"),
+        email=_g(row, col_map, "email"),
+        phone=_g(row, col_map, "phone"),
+        employees=_g(row, col_map, "employees"),
+        share_capital=_g(row, col_map, "share_capital"),
+        registration_date=_g(row, col_map, "registration_date"),
+        dissolution_date=dereg,
         status=status,
+        status_detail=status_detail,
+        vat_registered=_g(row, col_map, "vat_registered"),
+        activity_description=_g(row, col_map, "industry_desc"),
         source_url=f"https://www.allabolag.se/{reg_no_digits}",
     )
